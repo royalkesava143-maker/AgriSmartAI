@@ -1,0 +1,115 @@
+﻿@{
+    ViewData["Title"] = "AgriSmartAI - Farm to Home";
+}
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f8f1;
+    }
+
+    .navbar {
+        background: #176b3a;
+        color: white;
+        padding: 20px 7%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 75px 20px;
+        background: #e1f1df;
+    }
+
+    .hero h1 {
+        color: #176b3a;
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 18px;
+        color: #444;
+    }
+
+    .btn {
+        background: #176b3a;
+        color: white;
+        padding: 13px 25px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .products {
+        padding: 35px 7%;
+        text-align: center;
+    }
+
+    .product-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .product {
+        background: white;
+        padding: 25px;
+        width: 210px;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px #ddd;
+    }
+
+    .product h3 {
+        color: #176b3a;
+    }
+</style>
+
+<header class="navbar">
+    <h2>🌱 AgriSmartAI</h2>
+    <span>Farm to Home</span>
+</header>
+
+<section class="hero">
+    <h1>From Farmers Directly to You</h1>
+    <p>Empowering Farmers. Connecting Consumers. Building a Better Future.</p>
+    <button class="btn" onclick="document.getElementById('products').scrollIntoView()">
+        Explore Products
+    </button>
+</section>
+
+<section class="products" id="products">
+    <h2>Fresh Farm Products</h2>
+    <p>Buy directly from farmers at fair prices.</p>
+
+    <div class="product-list">
+        <div class="product">
+            <h3>🌾 Rice</h3>
+            <p>Direct from Farmers</p>
+            <h3>₹45 / kg</h3>
+            <button class="btn" onclick="alert('Rice selected!')">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <h3>🍅 Tomatoes</h3>
+            <p>Fresh Farm Produce</p>
+            <h3>₹25 / kg</h3>
+            <button class="btn" onclick="alert('Tomatoes selected!')">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <h3>🥔 Potatoes</h3>
+            <p>Direct Farmer Sales</p>
+            <h3>₹30 / kg</h3>
+            <button class="btn" onclick="alert('Potatoes selected!')">Buy Now</button>
+        </div>
+    </div>
+</section>
+<div class="text-center mt-4 mb-4">
+    <a href="/Home/AddCrop" class="btn btn-success btn-lg">
+        🌾 Farmer - Add Your Crop
+    </a>
+</div>

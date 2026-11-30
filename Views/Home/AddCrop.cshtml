@@ -1,0 +1,93 @@
+﻿@{
+    ViewData["Title"] = "Add Your Crop";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">🌾 Farmer Crop Registration</h2>
+    <p class="text-center">Sell your crops directly to consumers!</p>
+
+    <div class="card shadow p-4 mx-auto" style="max-width: 600px;">
+        <form action="/Home/AddCrop" method="post">
+
+            <div class="mb-3">
+                <label class="form-label">Farmer Name</label>
+                <input type="text" name="FarmerName"
+                       class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Crop Name</label>
+                <select name="CropName" id="cropName"
+                        class="form-control" required
+                        onchange="suggestPrice()">
+                    <option value="">Select Crop</option>
+                    <option value="Rice">Rice</option>
+                    <option value="Tomatoes">Tomatoes</option>
+                    <option value="Potatoes">Potatoes</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="alert alert-info">
+                <strong>🤖 AgriSmartAI Smart Price Suggestion</strong>
+                <p class="mb-0" id="priceSuggestion">
+                    Select a crop to see an indicative price.
+                </p>
+                <small>Demo estimate only. Not a live market price.</small>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Quantity (KG)</label>
+                <input type="number" name="Quantity"
+                       class="form-control" min="1" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Your Selling Price per KG (₹)</label>
+                <input type="number" name="Price" id="price"
+                       class="form-control" min="1"
+                       step="0.01" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Location</label>
+                <input type="text" name="Location"
+                       class="form-control" required />
+            </div>
+
+            <button type="submit" class="btn btn-success w-100">
+                Submit Crop Details
+            </button>
+        </form>
+    </div>
+</div>
+
+<script>
+    function suggestPrice() {
+        const crop = document.getElementById("cropName").value;
+        const price = document.getElementById("price");
+        const message = document.getElementById("priceSuggestion");
+
+        const demoPrices = {
+            Rice: 45,
+            Tomatoes: 25,
+            Potatoes: 30
+        };
+
+        if (demoPrices[crop]) {
+            price.value = demoPrices[crop];
+            message.innerText =
+                "Suggested demo price: ₹" + demoPrices[crop] + " per KG";
+        }
+        else if (crop === "Other") {
+            price.value = "";
+            message.innerText =
+                "Please enter your own selling price.";
+        }
+        else {
+            price.value = "";
+            message.innerText =
+                "Select a crop to see an indicative price.";
+        }
+    }
+</script>
