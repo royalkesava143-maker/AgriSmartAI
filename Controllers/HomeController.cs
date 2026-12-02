@@ -1,13 +1,18 @@
-
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using AgriSmartAI.Models;
-using System.Collections.Generic;
+using AgriSmartAI.Data;
 
 namespace AgriSmartAI.Controllers
 {
     public class HomeController : Controller
     {
-        private static readonly List<Crop> crops = new List<Crop>();
+        private readonly ApplicationDbContext _context;
+
+        public HomeController(ApplicationDbContext context)
+        {
+            _context = context;
+        }
 
         public IActionResult Index()
         {
@@ -21,15 +26,35 @@ namespace AgriSmartAI.Controllers
         }
 
         [HttpPost]
-        public IActionResult AddCrop(Crop crop)
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> AddCrop(
+            [Bind("FarmerName,CropName,Quantity,Price,Location")]
+            Crop crop)
         {
+            string[] allowedCrops =
+            {
+                "Rice",
+                "Tomatoes",
+                "Potatoes",
+                "Other"
+            };
+
+            if (!allowedCrops.Contains(crop.CropName))
+            {
+                ModelState.AddModelError(
+                    nameof(Crop.CropName),
+                    "Please select a valid crop.");
+            }
+
             if (ModelState.IsValid)
             {
-                crop.Id = crops.Count + 1;
-                crops.Add(crop);
+                crop.CreatedAt = DateTime.UtcNow;
 
-                TempData["SuccessMessage"] =
-                    "Your crop has been submitted successfully!";
+                _context.Crops.Add(crop);
+
+                await _context.SaveChangesAsync();
+
+                TempData["SuccessMessage"] = "SuccessMessage";
 
                 return RedirectToAction("Buyer");
             }
@@ -37,8 +62,14 @@ namespace AgriSmartAI.Controllers
             return View(crop);
         }
 
-        public IActionResult Buyer()
+        public async Task<IActionResult> Buyer()
         {
+            var crops = await _context.Crops
+                .AsNoTracking()
+                .OrderByDescending(c => c.CreatedAt)
+                .ThenByDescending(c => c.Id)
+                .ToListAsync();
+
             return View(crops);
         }
 

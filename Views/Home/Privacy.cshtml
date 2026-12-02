@@ -1,6 +1,15 @@
 ﻿@{
-    ViewData["Title"] = "Privacy Policy";
+    ViewData["Title"] = T["Privacy"].Value;
 }
-<h1>@ViewData["Title"]</h1>
 
-<p>Use this page to detail your site's privacy policy.</p>
+<div class="container mt-5">
+
+    <h1>@T["Privacy"]</h1>
+
+    <div class="alert alert-info mt-3">
+
+        @T["PrivacyNotice"]
+
+    </div>
+
+</div>

@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>মুখ্য পৃষ্ঠা</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>কৃষক</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>ক্ৰেতা</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>শস্য যোগ কৰক</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>সন্ধান কৰক</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>ভাষা বাছনি কৰক</value>
+  </data>
+  <data name="Privacy">
+    <value>গোপনীয়তা</value>
+  </data>
+  <data name="FarmerName">
+    <value>কৃষকৰ নাম</value>
+  </data>
+  <data name="CropName">
+    <value>শস্যৰ নাম</value>
+  </data>
+  <data name="Rice">
+    <value>চাউল</value>
+  </data>
+  <data name="Tomatoes">
+    <value>বিলাহী</value>
+  </data>
+  <data name="Potatoes">
+    <value>আলু</value>
+  </data>
+  <data name="Other">
+    <value>অন্যান্য</value>
+  </data>
+  <data name="Quantity">
+    <value>পৰিমাণ (কেজি)</value>
+  </data>
+  <data name="Price">
+    <value>প্ৰতি কেজিৰ দাম</value>
+  </data>
+  <data name="Location">
+    <value>স্থান</value>
+  </data>
+  <data name="Submit">
+    <value>শস্যৰ তথ্য জমা দিয়ক</value>
+  </data>
+  <data name="SelectCrop">
+    <value>শস্য বাছনি কৰক</value>
+  </data>
+  <data name="AllCrops">
+    <value>সকলো শস্য</value>
+  </data>
+  <data name="Crop">
+    <value>শস্য</value>
+  </data>
+  <data name="BuyNow">
+    <value>এতিয়াই কিনক</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>উপলব্ধ শস্য</value>
+  </data>
+  <data name="FarmToHome">
+    <value>পথাৰৰ পৰা ঘৰলৈ</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>সামগ্ৰী চাওক</value>
+  </data>
+  <data name="HeroTitle">
+    <value>কৃষকৰ পৰা পোনপটীয়াকৈ আপোনালৈ</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>কৃষকৰ সবলীকৰণ। গ্ৰাহকৰ সৈতে সংযোগ।</value>
+  </data>
+  <data name="FreshProducts">
+    <value>সতেজ কৃষিজাত সামগ্ৰী</value>
+  </data>
+  <data name="FairPrices">
+    <value>কৃষকৰ পৰা পোনপটীয়াকৈ উচিত মূল্যত কিনক।</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>আপোনাৰ শস্য সফলতাৰে পঞ্জীয়ন কৰা হৈছে!</value>
+  </data>
+  <data name="NoResults">
+    <value>মিল থকা শস্য পোৱা নগল।</value>
+  </data>
+  <data name="NoCrops">
+    <value>বৰ্তমান কোনো শস্য উপলব্ধ নাই।</value>
+  </data>
+  <data name="DemoPrice">
+    <value>কেৱল নমুনা অনুমান। বৰ্তমান বজাৰৰ মূল্য নহয়।</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>এইটো এটা নমুনা মঞ্চ। সংবেদনশীল ব্যক্তিগত তথ্য নিদিব।</value>
+  </data>
+</root>

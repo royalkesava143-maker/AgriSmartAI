@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>मुख्यपृष्ठ</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>शेतकरी</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>खरेदीदार</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>पीक जोडा</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>शोधा</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>भाषा निवडा</value>
+  </data>
+  <data name="Privacy">
+    <value>गोपनीयता</value>
+  </data>
+  <data name="FarmerName">
+    <value>शेतकऱ्याचे नाव</value>
+  </data>
+  <data name="CropName">
+    <value>पिकाचे नाव</value>
+  </data>
+  <data name="Rice">
+    <value>तांदूळ</value>
+  </data>
+  <data name="Tomatoes">
+    <value>टोमॅटो</value>
+  </data>
+  <data name="Potatoes">
+    <value>बटाटे</value>
+  </data>
+  <data name="Other">
+    <value>इतर</value>
+  </data>
+  <data name="Quantity">
+    <value>प्रमाण (किलो)</value>
+  </data>
+  <data name="Price">
+    <value>प्रति किलो किंमत</value>
+  </data>
+  <data name="Location">
+    <value>ठिकाण</value>
+  </data>
+  <data name="Submit">
+    <value>पिकाची माहिती सादर करा</value>
+  </data>
+  <data name="SelectCrop">
+    <value>पीक निवडा</value>
+  </data>
+  <data name="AllCrops">
+    <value>सर्व पिके</value>
+  </data>
+  <data name="Crop">
+    <value>पीक</value>
+  </data>
+  <data name="BuyNow">
+    <value>आता खरेदी करा</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>उपलब्ध पिके</value>
+  </data>
+  <data name="FarmToHome">
+    <value>शेतातून घरापर्यंत</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>उत्पादने पहा</value>
+  </data>
+  <data name="HeroTitle">
+    <value>शेतकऱ्यांकडून थेट तुमच्यापर्यंत</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>शेतकऱ्यांचे सक्षमीकरण. ग्राहकांना जोडणे.</value>
+  </data>
+  <data name="FreshProducts">
+    <value>ताजी कृषी उत्पादने</value>
+  </data>
+  <data name="FairPrices">
+    <value>शेतकऱ्यांकडून थेट योग्य किमतीत खरेदी करा.</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>तुमच्या पिकाची यशस्वी नोंदणी झाली!</value>
+  </data>
+  <data name="NoResults">
+    <value>जुळणारी पिके सापडली नाहीत.</value>
+  </data>
+  <data name="NoCrops">
+    <value>सध्या पिके उपलब्ध नाहीत.</value>
+  </data>
+  <data name="DemoPrice">
+    <value>केवळ नमुना अंदाज. प्रत्यक्ष बाजारभाव नाही.</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>हे प्रात्यक्षिक व्यासपीठ आहे. संवेदनशील वैयक्तिक माहिती देऊ नका.</value>
+  </data>
+</root>

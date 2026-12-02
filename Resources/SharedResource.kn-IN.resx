@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>ಮುಖಪುಟ</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>ರೈತ</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>ಖರೀದಿದಾರ</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>ಬೆಳೆ ಸೇರಿಸಿ</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>ಹುಡುಕಿ</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</value>
+  </data>
+  <data name="Privacy">
+    <value>ಗೌಪ್ಯತೆ</value>
+  </data>
+  <data name="FarmerName">
+    <value>ರೈತರ ಹೆಸರು</value>
+  </data>
+  <data name="CropName">
+    <value>ಬೆಳೆಯ ಹೆಸರು</value>
+  </data>
+  <data name="Rice">
+    <value>ಅಕ್ಕಿ</value>
+  </data>
+  <data name="Tomatoes">
+    <value>ಟೊಮೇಟೊ</value>
+  </data>
+  <data name="Potatoes">
+    <value>ಆಲೂಗಡ್ಡೆ</value>
+  </data>
+  <data name="Other">
+    <value>ಇತರೆ</value>
+  </data>
+  <data name="Quantity">
+    <value>ಪ್ರಮಾಣ (ಕೆಜಿ)</value>
+  </data>
+  <data name="Price">
+    <value>ಕೆಜಿ ಬೆಲೆ</value>
+  </data>
+  <data name="Location">
+    <value>ಸ್ಥಳ</value>
+  </data>
+  <data name="Submit">
+    <value>ಬೆಳೆ ವಿವರಗಳನ್ನು ಸಲ್ಲಿಸಿ</value>
+  </data>
+  <data name="SelectCrop">
+    <value>ಬೆಳೆ ಆಯ್ಕೆಮಾಡಿ</value>
+  </data>
+  <data name="AllCrops">
+    <value>ಎಲ್ಲಾ ಬೆಳೆಗಳು</value>
+  </data>
+  <data name="Crop">
+    <value>ಬೆಳೆ</value>
+  </data>
+  <data name="BuyNow">
+    <value>ಈಗ ಖರೀದಿಸಿ</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>ಲಭ್ಯವಿರುವ ಬೆಳೆಗಳು</value>
+  </data>
+  <data name="FarmToHome">
+    <value>ಹೊಲದಿಂದ ಮನೆಗೆ</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>ಉತ್ಪನ್ನಗಳನ್ನು ನೋಡಿ</value>
+  </data>
+  <data name="HeroTitle">
+    <value>ರೈತರಿಂದ ನೇರವಾಗಿ ನಿಮಗೆ</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>ರೈತರ ಸಬಲೀಕರಣ. ಗ್ರಾಹಕರ ಸಂಪರ್ಕ.</value>
+  </data>
+  <data name="FreshProducts">
+    <value>ತಾಜಾ ಕೃಷಿ ಉತ್ಪನ್ನಗಳು</value>
+  </data>
+  <data name="FairPrices">
+    <value>ರೈತರಿಂದ ನೇರವಾಗಿ ನ್ಯಾಯಯುತ ಬೆಲೆಗೆ ಖರೀದಿಸಿ.</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>ನಿಮ್ಮ ಬೆಳೆ ಯಶಸ್ವಿಯಾಗಿ ನೋಂದಾಯಿಸಲಾಗಿದೆ!</value>
+  </data>
+  <data name="NoResults">
+    <value>ಹೊಂದುವ ಬೆಳೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ.</value>
+  </data>
+  <data name="NoCrops">
+    <value>ಸದ್ಯಕ್ಕೆ ಬೆಳೆಗಳು ಲಭ್ಯವಿಲ್ಲ.</value>
+  </data>
+  <data name="DemoPrice">
+    <value>ಮಾದರಿ ಅಂದಾಜು ಮಾತ್ರ. ನೇರ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಅಲ್ಲ.</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>ಇದು ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ವೇದಿಕೆ. ಸೂಕ್ಷ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಸಲ್ಲಿಸಬೇಡಿ.</value>
+  </data>
+</root>

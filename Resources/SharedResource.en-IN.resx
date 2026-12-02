@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>Farmer</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>Buyer</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>Add Crop</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>Select Language</value>
+  </data>
+  <data name="Privacy">
+    <value>Privacy</value>
+  </data>
+  <data name="FarmerName">
+    <value>Farmer Name</value>
+  </data>
+  <data name="CropName">
+    <value>Crop Name</value>
+  </data>
+  <data name="Rice">
+    <value>Rice</value>
+  </data>
+  <data name="Tomatoes">
+    <value>Tomatoes</value>
+  </data>
+  <data name="Potatoes">
+    <value>Potatoes</value>
+  </data>
+  <data name="Other">
+    <value>Other</value>
+  </data>
+  <data name="Quantity">
+    <value>Quantity (KG)</value>
+  </data>
+  <data name="Price">
+    <value>Price per KG</value>
+  </data>
+  <data name="Location">
+    <value>Location</value>
+  </data>
+  <data name="Submit">
+    <value>Submit Crop Details</value>
+  </data>
+  <data name="SelectCrop">
+    <value>Select Crop</value>
+  </data>
+  <data name="AllCrops">
+    <value>All Crops</value>
+  </data>
+  <data name="Crop">
+    <value>Crop</value>
+  </data>
+  <data name="BuyNow">
+    <value>Buy Now</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>Available Crops</value>
+  </data>
+  <data name="FarmToHome">
+    <value>Farm to Home</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>Explore Products</value>
+  </data>
+  <data name="HeroTitle">
+    <value>From Farmers Directly to You</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>Empowering Farmers. Connecting Consumers.</value>
+  </data>
+  <data name="FreshProducts">
+    <value>Fresh Farm Products</value>
+  </data>
+  <data name="FairPrices">
+    <value>Buy directly from farmers at fair prices.</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>Your crop has been submitted successfully!</value>
+  </data>
+  <data name="NoResults">
+    <value>No matching crops found.</value>
+  </data>
+  <data name="NoCrops">
+    <value>No crops available yet.</value>
+  </data>
+  <data name="DemoPrice">
+    <value>Demo estimate only. Not a live market price.</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>This is a demonstration platform. Do not submit sensitive personal information.</value>
+  </data>
+</root>

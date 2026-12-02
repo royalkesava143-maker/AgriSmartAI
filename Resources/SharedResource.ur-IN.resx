@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>ہوم</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>کسان</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>خریدار</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>فصل شامل کریں</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>تلاش کریں</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>زبان منتخب کریں</value>
+  </data>
+  <data name="Privacy">
+    <value>رازداری</value>
+  </data>
+  <data name="FarmerName">
+    <value>کسان کا نام</value>
+  </data>
+  <data name="CropName">
+    <value>فصل کا نام</value>
+  </data>
+  <data name="Rice">
+    <value>چاول</value>
+  </data>
+  <data name="Tomatoes">
+    <value>ٹماٹر</value>
+  </data>
+  <data name="Potatoes">
+    <value>آلو</value>
+  </data>
+  <data name="Other">
+    <value>دیگر</value>
+  </data>
+  <data name="Quantity">
+    <value>مقدار (کلو)</value>
+  </data>
+  <data name="Price">
+    <value>فی کلو قیمت</value>
+  </data>
+  <data name="Location">
+    <value>مقام</value>
+  </data>
+  <data name="Submit">
+    <value>فصل کی تفصیلات جمع کریں</value>
+  </data>
+  <data name="SelectCrop">
+    <value>فصل منتخب کریں</value>
+  </data>
+  <data name="AllCrops">
+    <value>تمام فصلیں</value>
+  </data>
+  <data name="Crop">
+    <value>فصل</value>
+  </data>
+  <data name="BuyNow">
+    <value>ابھی خریدیں</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>دستیاب فصلیں</value>
+  </data>
+  <data name="FarmToHome">
+    <value>کھیت سے گھر تک</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>مصنوعات دیکھیں</value>
+  </data>
+  <data name="HeroTitle">
+    <value>کسانوں سے براہ راست آپ تک</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>کسانوں کو بااختیار بنانا۔ صارفین کو جوڑنا۔</value>
+  </data>
+  <data name="FreshProducts">
+    <value>تازہ زرعی مصنوعات</value>
+  </data>
+  <data name="FairPrices">
+    <value>کسانوں سے براہ راست مناسب قیمت پر خریدیں۔</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>آپ کی فصل کامیابی سے درج ہو گئی ہے!</value>
+  </data>
+  <data name="NoResults">
+    <value>کوئی مماثل فصل نہیں ملی۔</value>
+  </data>
+  <data name="NoCrops">
+    <value>ابھی کوئی فصل دستیاب نہیں ہے۔</value>
+  </data>
+  <data name="DemoPrice">
+    <value>صرف نمونہ تخمینہ۔ موجودہ مارکیٹ قیمت نہیں۔</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>یہ ایک نمائشی پلیٹ فارم ہے۔ حساس ذاتی معلومات درج نہ کریں۔</value>
+  </data>
+</root>

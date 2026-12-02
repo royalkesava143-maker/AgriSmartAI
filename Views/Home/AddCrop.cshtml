@@ -1,69 +1,109 @@
-﻿@{
-    ViewData["Title"] = "Add Your Crop";
+﻿@model Crop
+
+@{
+    ViewData["Title"] = T["AddCrop"].Value;
 }
 
 <div class="container mt-5">
-    <h2 class="text-center mb-4">🌾 Farmer Crop Registration</h2>
-    <p class="text-center">Sell your crops directly to consumers!</p>
 
-    <div class="card shadow p-4 mx-auto" style="max-width: 600px;">
-        <form action="/Home/AddCrop" method="post">
+    <h2 class="text-center mb-4">
+        🌾 @T["Farmer"] - @T["AddCrop"]
+    </h2>
+
+    <div class="card shadow p-4 mx-auto"
+         style="max-width: 600px;">
+
+        <form asp-controller="Home"
+              asp-action="AddCrop"
+              method="post">
+
+            <div asp-validation-summary="All"
+                 class="text-danger"></div>
 
             <div class="mb-3">
-                <label class="form-label">Farmer Name</label>
-                <input type="text" name="FarmerName"
+                <label asp-for="FarmerName" class="form-label">
+                    @T["FarmerName"]
+                </label>
+                <input asp-for="FarmerName"
                        class="form-control" required />
             </div>
 
             <div class="mb-3">
-                <label class="form-label">Crop Name</label>
-                <select name="CropName" id="cropName"
-                        class="form-control" required
+                <label asp-for="CropName" class="form-label">
+                    @T["CropName"]
+                </label>
+
+                <select asp-for="CropName"
+                        id="cropName"
+                        class="form-select"
+                        required
                         onchange="suggestPrice()">
-                    <option value="">Select Crop</option>
-                    <option value="Rice">Rice</option>
-                    <option value="Tomatoes">Tomatoes</option>
-                    <option value="Potatoes">Potatoes</option>
-                    <option value="Other">Other</option>
+
+                    <option value="">@T["SelectCrop"]</option>
+                    <option value="Rice">@T["Rice"]</option>
+                    <option value="Tomatoes">@T["Tomatoes"]</option>
+                    <option value="Potatoes">@T["Potatoes"]</option>
+                    <option value="Other">@T["Other"]</option>
+
                 </select>
             </div>
 
             <div class="alert alert-info">
-                <strong>🤖 AgriSmartAI Smart Price Suggestion</strong>
+
+                <strong>🤖 AgriSmartAI</strong>
+
                 <p class="mb-0" id="priceSuggestion">
-                    Select a crop to see an indicative price.
+                    @T["SelectCrop"]
                 </p>
-                <small>Demo estimate only. Not a live market price.</small>
+
+                <small>
+                    @T["DemoPrice"]
+                </small>
+
             </div>
 
             <div class="mb-3">
-                <label class="form-label">Quantity (KG)</label>
-                <input type="number" name="Quantity"
-                       class="form-control" min="1" required />
+                <label asp-for="Quantity" class="form-label">
+                    @T["Quantity"]
+                </label>
+                <input asp-for="Quantity"
+                       type="number"
+                       class="form-control"
+                       min="1" required />
             </div>
 
             <div class="mb-3">
-                <label class="form-label">Your Selling Price per KG (₹)</label>
-                <input type="number" name="Price" id="price"
-                       class="form-control" min="1"
+                <label asp-for="Price" class="form-label">
+                    @T["Price"] (₹)
+                </label>
+                <input asp-for="Price"
+                       id="price"
+                       type="number"
+                       class="form-control"
+                       min="1"
                        step="0.01" required />
             </div>
 
             <div class="mb-3">
-                <label class="form-label">Location</label>
-                <input type="text" name="Location"
+                <label asp-for="Location" class="form-label">
+                    @T["Location"]
+                </label>
+                <input asp-for="Location"
                        class="form-control" required />
             </div>
 
-            <button type="submit" class="btn btn-success w-100">
-                Submit Crop Details
+            <button type="submit"
+                    class="btn btn-success w-100">
+                @T["Submit"]
             </button>
+
         </form>
     </div>
 </div>
 
 <script>
     function suggestPrice() {
+
         const crop = document.getElementById("cropName").value;
         const price = document.getElementById("price");
         const message = document.getElementById("priceSuggestion");
@@ -76,18 +116,11 @@
 
         if (demoPrices[crop]) {
             price.value = demoPrices[crop];
-            message.innerText =
-                "Suggested demo price: ₹" + demoPrices[crop] + " per KG";
-        }
-        else if (crop === "Other") {
-            price.value = "";
-            message.innerText =
-                "Please enter your own selling price.";
+            message.innerText = "₹" + demoPrices[crop] + " / KG";
         }
         else {
             price.value = "";
-            message.innerText =
-                "Select a crop to see an indicative price.";
+            message.innerText = "";
         }
     }
 </script>

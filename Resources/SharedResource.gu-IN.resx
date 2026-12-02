@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>મુખ્ય પૃષ્ઠ</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>ખેડૂત</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>ખરીદનાર</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>પાક ઉમેરો</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>શોધો</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>ભાષા પસંદ કરો</value>
+  </data>
+  <data name="Privacy">
+    <value>ગોપનીયતા</value>
+  </data>
+  <data name="FarmerName">
+    <value>ખેડૂતનું નામ</value>
+  </data>
+  <data name="CropName">
+    <value>પાકનું નામ</value>
+  </data>
+  <data name="Rice">
+    <value>ચોખા</value>
+  </data>
+  <data name="Tomatoes">
+    <value>ટામેટાં</value>
+  </data>
+  <data name="Potatoes">
+    <value>બટાકા</value>
+  </data>
+  <data name="Other">
+    <value>અન્ય</value>
+  </data>
+  <data name="Quantity">
+    <value>જથ્થો (કિલો)</value>
+  </data>
+  <data name="Price">
+    <value>પ્રતિ કિલો ભાવ</value>
+  </data>
+  <data name="Location">
+    <value>સ્થળ</value>
+  </data>
+  <data name="Submit">
+    <value>પાકની વિગતો સબમિટ કરો</value>
+  </data>
+  <data name="SelectCrop">
+    <value>પાક પસંદ કરો</value>
+  </data>
+  <data name="AllCrops">
+    <value>બધા પાક</value>
+  </data>
+  <data name="Crop">
+    <value>પાક</value>
+  </data>
+  <data name="BuyNow">
+    <value>હમણાં ખરીદો</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>ઉપલબ્ધ પાક</value>
+  </data>
+  <data name="FarmToHome">
+    <value>ખેતરથી ઘર સુધી</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>ઉત્પાદનો જુઓ</value>
+  </data>
+  <data name="HeroTitle">
+    <value>ખેડૂતો પાસેથી સીધા તમારા સુધી</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>ખેડૂતોનું સશક્તિકરણ. ગ્રાહકોને જોડવા.</value>
+  </data>
+  <data name="FreshProducts">
+    <value>તાજા કૃષિ ઉત્પાદનો</value>
+  </data>
+  <data name="FairPrices">
+    <value>ખેડૂતો પાસેથી સીધા વાજબી ભાવે ખરીદો.</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>તમારો પાક સફળતાપૂર્વક નોંધાયો છે!</value>
+  </data>
+  <data name="NoResults">
+    <value>મેળ ખાતા પાક મળ્યા નથી.</value>
+  </data>
+  <data name="NoCrops">
+    <value>હાલ કોઈ પાક ઉપલબ્ધ નથી.</value>
+  </data>
+  <data name="DemoPrice">
+    <value>માત્ર ડેમો અંદાજ. વર્તમાન બજારભાવ નથી.</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>આ એક ડેમો પ્લેટફોર્મ છે. સંવેદનશીલ વ્યક્તિગત માહિતી આપશો નહીં.</value>
+  </data>
+</root>

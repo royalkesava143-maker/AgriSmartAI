@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>ഹോം</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>കർഷകൻ</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>വാങ്ങുന്നയാൾ</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>വിള ചേർക്കുക</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>തിരയുക</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>ഭാഷ തിരഞ്ഞെടുക്കുക</value>
+  </data>
+  <data name="Privacy">
+    <value>സ്വകാര്യത</value>
+  </data>
+  <data name="FarmerName">
+    <value>കർഷകന്റെ പേര്</value>
+  </data>
+  <data name="CropName">
+    <value>വിളയുടെ പേര്</value>
+  </data>
+  <data name="Rice">
+    <value>അരി</value>
+  </data>
+  <data name="Tomatoes">
+    <value>തക്കാളി</value>
+  </data>
+  <data name="Potatoes">
+    <value>ഉരുളക്കിഴങ്ങ്</value>
+  </data>
+  <data name="Other">
+    <value>മറ്റുള്ളവ</value>
+  </data>
+  <data name="Quantity">
+    <value>അളവ് (കിലോ)</value>
+  </data>
+  <data name="Price">
+    <value>കിലോ വില</value>
+  </data>
+  <data name="Location">
+    <value>സ്ഥലം</value>
+  </data>
+  <data name="Submit">
+    <value>വിള വിവരങ്ങൾ സമർപ്പിക്കുക</value>
+  </data>
+  <data name="SelectCrop">
+    <value>വിള തിരഞ്ഞെടുക്കുക</value>
+  </data>
+  <data name="AllCrops">
+    <value>എല്ലാ വിളകളും</value>
+  </data>
+  <data name="Crop">
+    <value>വിള</value>
+  </data>
+  <data name="BuyNow">
+    <value>ഇപ്പോൾ വാങ്ങുക</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>ലഭ്യമായ വിളകൾ</value>
+  </data>
+  <data name="FarmToHome">
+    <value>കൃഷിയിടത്തിൽ നിന്ന് വീട്ടിലേക്ക്</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>ഉൽപ്പന്നങ്ങൾ കാണുക</value>
+  </data>
+  <data name="HeroTitle">
+    <value>കർഷകരിൽ നിന്ന് നേരിട്ട് നിങ്ങളിലേക്ക്</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>കർഷകരെ ശാക്തീകരിക്കുക. ഉപഭോക്താക്കളെ ബന്ധിപ്പിക്കുക.</value>
+  </data>
+  <data name="FreshProducts">
+    <value>പുതിയ കാർഷിക ഉൽപ്പന്നങ്ങൾ</value>
+  </data>
+  <data name="FairPrices">
+    <value>കർഷകരിൽ നിന്ന് നേരിട്ട് ന്യായമായ വിലയ്ക്ക് വാങ്ങുക.</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>നിങ്ങളുടെ വിള വിജയകരമായി രജിസ്റ്റർ ചെയ്തു!</value>
+  </data>
+  <data name="NoResults">
+    <value>പൊരുത്തപ്പെടുന്ന വിളകൾ കണ്ടെത്തിയില്ല.</value>
+  </data>
+  <data name="NoCrops">
+    <value>നിലവിൽ വിളകൾ ലഭ്യമല്ല.</value>
+  </data>
+  <data name="DemoPrice">
+    <value>ഡെമോ വിലയിരുത്തൽ മാത്രം. തത്സമയ വിപണി വിലയല്ല.</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>ഇത് ഒരു മാതൃകാ പ്ലാറ്റ്ഫോമാണ്. സ്വകാര്യ വിവരങ്ങൾ നൽകരുത്.</value>
+  </data>
+</root>

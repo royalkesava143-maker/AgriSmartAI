@@ -1,5 +1,10 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+﻿@using Microsoft.Extensions.Localization
+@using System.Globalization
+@inject IStringLocalizer<AgriSmartAI.SharedResource> Localizer
+
+<!DOCTYPE html>
+<html lang="@CultureInfo.CurrentUICulture.Name"
+      dir="@(CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft ? "rtl" : "ltr")">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,14 +26,57 @@
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
                     <ul class="navbar-nav flex-grow-1">
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">@Localizer["Home"]</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">@T["Privacy"]</a>
                         </li>
                     </ul>
                 </div>
             </div>
+            <form asp-controller="Language"
+                  asp-action="SetLanguage"
+                  method="post"
+                  class="d-flex align-items-center p-2">
+
+                <input type="hidden"
+                       name="returnUrl"
+                       value="@(Context.Request.Path.ToString() + Context.Request.QueryString.ToString())" />
+
+                <select name="culture"
+                        class="form-select"
+                        aria-label="@Localizer["SelectLanguage"]"
+                        onchange="this.form.submit()">
+
+                    @{
+                        var languages = new Dictionary<string, string>
+            {
+                { "en-IN", "English" },
+                { "te-IN", "తెలుగు" },
+                { "hi-IN", "हिन्दी" },
+                { "ta-IN", "தமிழ்" },
+                { "kn-IN", "ಕನ್ನಡ" },
+                { "ml-IN", "മലയാളം" },
+                { "mr-IN", "मराठी" },
+                { "bn-IN", "বাংলা" },
+                { "gu-IN", "ગુજરાતી" },
+                { "pa-IN", "ਪੰਜਾਬੀ" },
+                { "or-IN", "ଓଡ଼ିଆ" },
+                { "as-IN", "অসমীয়া" },
+                { "ur-IN", "اردو" }
+            };
+                    }
+
+                    @foreach (var language in languages)
+                    {
+                        <option value="@language.Key"
+                                selected="@(CultureInfo.CurrentUICulture.Name == language.Key)">
+                            @language.Value
+                        </option>
+                    }
+
+                </select>
+            </form>
         </nav>
     </header>
     <div class="container">
@@ -39,7 +87,7 @@
 
     <footer class="border-top footer text-muted">
         <div class="container">
-            &copy; 2026 - AgriSmartAI - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+            &copy; 2026 - AgriSmartAI - <a asp-area="" asp-controller="Home" asp-action="Privacy">@T["Privacy"]</a>
         </div>
     </footer>
     <script src="~/lib/jquery/dist/jquery.min.js"></script>

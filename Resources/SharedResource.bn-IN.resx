@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>হোম</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>কৃষক</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>ক্রেতা</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>ফসল যোগ করুন</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>খুঁজুন</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>ভাষা নির্বাচন করুন</value>
+  </data>
+  <data name="Privacy">
+    <value>গোপনীয়তা</value>
+  </data>
+  <data name="FarmerName">
+    <value>কৃষকের নাম</value>
+  </data>
+  <data name="CropName">
+    <value>ফসলের নাম</value>
+  </data>
+  <data name="Rice">
+    <value>চাল</value>
+  </data>
+  <data name="Tomatoes">
+    <value>টমেটো</value>
+  </data>
+  <data name="Potatoes">
+    <value>আলু</value>
+  </data>
+  <data name="Other">
+    <value>অন্যান্য</value>
+  </data>
+  <data name="Quantity">
+    <value>পরিমাণ (কেজি)</value>
+  </data>
+  <data name="Price">
+    <value>প্রতি কেজির দাম</value>
+  </data>
+  <data name="Location">
+    <value>অবস্থান</value>
+  </data>
+  <data name="Submit">
+    <value>ফসলের তথ্য জমা দিন</value>
+  </data>
+  <data name="SelectCrop">
+    <value>ফসল নির্বাচন করুন</value>
+  </data>
+  <data name="AllCrops">
+    <value>সব ফসল</value>
+  </data>
+  <data name="Crop">
+    <value>ফসল</value>
+  </data>
+  <data name="BuyNow">
+    <value>এখন কিনুন</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>উপলব্ধ ফসল</value>
+  </data>
+  <data name="FarmToHome">
+    <value>খেত থেকে বাড়িতে</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>পণ্য দেখুন</value>
+  </data>
+  <data name="HeroTitle">
+    <value>কৃষকদের কাছ থেকে সরাসরি আপনার কাছে</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>কৃষকদের ক্ষমতায়ন। ভোক্তাদের সংযোগ।</value>
+  </data>
+  <data name="FreshProducts">
+    <value>তাজা কৃষিপণ্য</value>
+  </data>
+  <data name="FairPrices">
+    <value>কৃষকদের কাছ থেকে সরাসরি ন্যায্য দামে কিনুন।</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>আপনার ফসল সফলভাবে নিবন্ধিত হয়েছে!</value>
+  </data>
+  <data name="NoResults">
+    <value>মিলে যাওয়া ফসল পাওয়া যায়নি।</value>
+  </data>
+  <data name="NoCrops">
+    <value>এখন কোনো ফসল উপলব্ধ নেই।</value>
+  </data>
+  <data name="DemoPrice">
+    <value>শুধু নমুনা অনুমান। বর্তমান বাজারদর নয়।</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>এটি একটি প্রদর্শনী প্ল্যাটফর্ম। সংবেদনশীল ব্যক্তিগত তথ্য দেবেন না।</value>
+  </data>
+</root>

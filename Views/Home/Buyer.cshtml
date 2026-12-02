@@ -1,117 +1,154 @@
-﻿@using System.Linq
-@model IEnumerable<AgriSmartAI.Models.Crop>
+﻿@model IEnumerable<AgriSmartAI.Models.Crop>
 
 @{
-    ViewData["Title"] = "Available Crops";
+    ViewData["Title"] = T["AvailableCrops"].Value;
 }
 
 <div class="container mt-5">
-    <h2 class="text-center mb-3">🛒 Fresh Crops Direct from Farmers</h2>
-    <p class="text-center">Buy directly from farmers. No middlemen!</p>
+
+    <h2 class="text-center mb-4">
+        🛒 @T["AvailableCrops"]
+    </h2>
 
     @if (TempData["SuccessMessage"] != null)
     {
         <div class="alert alert-success text-center">
-            @TempData["SuccessMessage"]
+            @T["SuccessMessage"]
         </div>
     }
 
-    <div class="row mb-4">
-        <div class="col-md-7 mb-2">
-            <input type="text" id="searchInput"
-                   class="form-control"
-                   placeholder="Search crop, farmer or location..."
-                   onkeyup="filterCrops()" />
-        </div>
-        <div class="col-md-5 mb-2">
-            <select id="cropFilter" class="form-control"
-                    onchange="filterCrops()">
-                <option value="">All Crops</option>
-                <option value="Rice">Rice</option>
-                <option value="Tomatoes">Tomatoes</option>
-                <option value="Potatoes">Potatoes</option>
-                <option value="Other">Other</option>
-            </select>
-        </div>
-    </div>
-
-    @if (Model != null && Model.Any())
+    @if (Model.Any())
     {
+        <div class="row mb-4">
+
+            <div class="col-md-8 mb-2">
+                <input type="text"
+                       id="searchInput"
+                       class="form-control"
+                       placeholder="@T["Search"]"
+                       oninput="filterCrops()" />
+            </div>
+
+            <div class="col-md-4 mb-2">
+                <select id="cropFilter"
+                        class="form-select"
+                        onchange="filterCrops()">
+
+                    <option value="all">@T["AllCrops"]</option>
+                    <option value="rice">@T["Rice"]</option>
+                    <option value="tomatoes">@T["Tomatoes"]</option>
+                    <option value="potatoes">@T["Potatoes"]</option>
+                    <option value="other">@T["Other"]</option>
+
+                </select>
+            </div>
+
+        </div>
+
         <div class="table-responsive">
-            <table class="table table-bordered table-striped"
-                   id="cropTable">
+
+            <table class="table table-bordered table-striped">
+
                 <thead class="table-success">
                     <tr>
-                        <th>Farmer</th>
-                        <th>Crop</th>
-                        <th>Quantity (KG)</th>
-                        <th>Price / KG</th>
-                        <th>Location</th>
+                        <th>@T["Farmer"]</th>
+                        <th>@T["Crop"]</th>
+                        <th>@T["Quantity"]</th>
+                        <th>@T["Price"]</th>
+                        <th>@T["Location"]</th>
                     </tr>
                 </thead>
-                <tbody>
+
+                <tbody id="cropTable">
+
                     @foreach (var crop in Model)
                     {
-                        <tr>
+                        <tr data-crop="@crop.CropName.ToLowerInvariant()">
+
                             <td>@crop.FarmerName</td>
-                            <td>@crop.CropName</td>
+                            <td>@T[crop.CropName]</td>
                             <td>@crop.Quantity</td>
                             <td>₹@crop.Price</td>
                             <td>@crop.Location</td>
+
                         </tr>
                     }
+
                 </tbody>
+
             </table>
-            <p id="noResults" class="alert alert-warning text-center"
+
+            <p id="noResults"
+               class="alert alert-warning text-center"
                style="display:none;">
-                No matching crops found.
+                @T["NoResults"]
             </p>
+
         </div>
     }
     else
     {
         <div class="alert alert-info text-center">
-            No crops available yet. Farmers can add their crops!
+            @T["NoCrops"]
         </div>
     }
 
     <div class="text-center mt-4">
-        <a href="/Home/AddCrop" class="btn btn-success">
-            🌾 Add Your Crop
+
+        <a asp-controller="Home"
+           asp-action="AddCrop"
+           class="btn btn-success">
+            🌾 @T["AddCrop"]
         </a>
-        <a href="/" class="btn btn-secondary">Home</a>
+
+        <a asp-controller="Home"
+           asp-action="Index"
+           class="btn btn-secondary">
+            @T["Home"]
+        </a>
+
     </div>
+
 </div>
 
 <script>
     function filterCrops() {
-        const search = document.getElementById("searchInput")
+
+        const searchText = document
+            .getElementById("searchInput")
+            .value.toLowerCase().trim();
+
+        const selectedCrop = document
+            .getElementById("cropFilter")
             .value.toLowerCase();
-        const selectedCrop = document.getElementById("cropFilter")
-            .value.toLowerCase();
-        const rows = document.querySelectorAll("#cropTable tbody tr");
+
+        const rows = document.querySelectorAll("#cropTable tr");
+
         let visibleCount = 0;
 
-        rows.forEach(row => {
-            const rowText = row.innerText.toLowerCase();
-            const cropName = row.cells[1].innerText.toLowerCase();
+        rows.forEach(function(row) {
 
-            const matchesSearch = rowText.includes(search);
-            const matchesCrop = selectedCrop === "" ||
+            const cropName = row.dataset.crop;
+            const rowText = row.innerText.toLowerCase();
+
+            const matchesSearch =
+                rowText.includes(searchText) ||
+                cropName.includes(searchText);
+
+            const matchesCrop =
+                selectedCrop === "all" ||
                 cropName === selectedCrop;
 
             if (matchesSearch && matchesCrop) {
                 row.style.display = "";
                 visibleCount++;
-            } else {
+            }
+            else {
                 row.style.display = "none";
             }
         });
 
-        const noResults = document.getElementById("noResults");
-        if (noResults) {
-            noResults.style.display =
-                visibleCount === 0 ? "block" : "none";
-        }
+        document.getElementById("noResults").style.display =
+            visibleCount === 0 ? "block" : "none";
     }
 </script>

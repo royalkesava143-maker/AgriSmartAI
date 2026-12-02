@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>முகப்பு</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>விவசாயி</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>வாங்குபவர்</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>பயிரைச் சேர்க்கவும்</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>தேடுக</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>மொழியைத் தேர்ந்தெடுக்கவும்</value>
+  </data>
+  <data name="Privacy">
+    <value>தனியுரிமை</value>
+  </data>
+  <data name="FarmerName">
+    <value>விவசாயி பெயர்</value>
+  </data>
+  <data name="CropName">
+    <value>பயிரின் பெயர்</value>
+  </data>
+  <data name="Rice">
+    <value>அரிசி</value>
+  </data>
+  <data name="Tomatoes">
+    <value>தக்காளி</value>
+  </data>
+  <data name="Potatoes">
+    <value>உருளைக்கிழங்கு</value>
+  </data>
+  <data name="Other">
+    <value>மற்றவை</value>
+  </data>
+  <data name="Quantity">
+    <value>அளவு (கிலோ)</value>
+  </data>
+  <data name="Price">
+    <value>கிலோ விலை</value>
+  </data>
+  <data name="Location">
+    <value>இடம்</value>
+  </data>
+  <data name="Submit">
+    <value>பயிர் விவரங்களைச் சமர்ப்பிக்கவும்</value>
+  </data>
+  <data name="SelectCrop">
+    <value>பயிரைத் தேர்ந்தெடுக்கவும்</value>
+  </data>
+  <data name="AllCrops">
+    <value>அனைத்து பயிர்கள்</value>
+  </data>
+  <data name="Crop">
+    <value>பயிர்</value>
+  </data>
+  <data name="BuyNow">
+    <value>இப்போது வாங்கவும்</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>கிடைக்கும் பயிர்கள்</value>
+  </data>
+  <data name="FarmToHome">
+    <value>வயலிலிருந்து வீட்டிற்கு</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>பொருட்களைப் பாருங்கள்</value>
+  </data>
+  <data name="HeroTitle">
+    <value>விவசாயிகளிடமிருந்து நேரடியாக உங்களுக்கு</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>விவசாயிகளை வலுப்படுத்துதல். நுகர்வோரை இணைத்தல்.</value>
+  </data>
+  <data name="FreshProducts">
+    <value>புதிய விவசாயப் பொருட்கள்</value>
+  </data>
+  <data name="FairPrices">
+    <value>விவசாயிகளிடமிருந்து நியாயமான விலையில் நேரடியாக வாங்குங்கள்.</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>உங்கள் பயிர் வெற்றிகரமாக பதிவு செய்யப்பட்டது!</value>
+  </data>
+  <data name="NoResults">
+    <value>பொருந்தும் பயிர்கள் கிடைக்கவில்லை.</value>
+  </data>
+  <data name="NoCrops">
+    <value>தற்போது பயிர்கள் கிடைக்கவில்லை.</value>
+  </data>
+  <data name="DemoPrice">
+    <value>மாதிரி மதிப்பீடு மட்டுமே. நேரடி சந்தை விலை அல்ல.</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>இது ஒரு மாதிரி தளம். முக்கியமான தனிப்பட்ட தகவல்களை உள்ளிட வேண்டாம்.</value>
+  </data>
+</root>

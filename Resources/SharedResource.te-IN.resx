@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>హోమ్</value>
+  </data>
+  <data name="Farmer" xml:space="preserve">
+    <value>రైతు</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>కొనుగోలుదారు</value>
+  </data>
+  <data name="AddCrop" xml:space="preserve">
+    <value>పంటను జోడించండి</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>వెతకండి</value>
+  </data>
+  <data name="SelectLanguage" xml:space="preserve">
+    <value>భాషను ఎంచుకోండి</value>
+  </data>
+  <data name="Privacy">
+    <value>గోప్యత</value>
+  </data>
+  <data name="FarmerName">
+    <value>రైతు పేరు</value>
+  </data>
+  <data name="CropName">
+    <value>పంట పేరు</value>
+  </data>
+  <data name="Rice">
+    <value>బియ్యం</value>
+  </data>
+  <data name="Tomatoes">
+    <value>టమాటాలు</value>
+  </data>
+  <data name="Potatoes">
+    <value>బంగాళాదుంపలు</value>
+  </data>
+  <data name="Other">
+    <value>ఇతర</value>
+  </data>
+  <data name="Quantity">
+    <value>పరిమాణం (కిలోలు)</value>
+  </data>
+  <data name="Price">
+    <value>కిలో ధర</value>
+  </data>
+  <data name="Location">
+    <value>ప్రాంతం</value>
+  </data>
+  <data name="Submit">
+    <value>పంట వివరాలు సమర్పించండి</value>
+  </data>
+  <data name="SelectCrop">
+    <value>పంటను ఎంచుకోండి</value>
+  </data>
+  <data name="AllCrops">
+    <value>అన్ని పంటలు</value>
+  </data>
+  <data name="Crop">
+    <value>పంట</value>
+  </data>
+  <data name="BuyNow">
+    <value>ఇప్పుడే కొనండి</value>
+  </data>
+  <data name="AvailableCrops">
+    <value>అందుబాటులో ఉన్న పంటలు</value>
+  </data>
+  <data name="FarmToHome">
+    <value>పొలం నుంచి ఇంటికి</value>
+  </data>
+  <data name="ExploreProducts">
+    <value>ఉత్పత్తులను చూడండి</value>
+  </data>
+  <data name="HeroTitle">
+    <value>రైతుల నుంచి నేరుగా మీకు</value>
+  </data>
+  <data name="HeroSubtitle">
+    <value>రైతులకు సాధికారత. వినియోగదారులతో అనుసంధానం.</value>
+  </data>
+  <data name="FreshProducts">
+    <value>తాజా వ్యవసాయ ఉత్పత్తులు</value>
+  </data>
+  <data name="FairPrices">
+    <value>రైతుల నుంచి నేరుగా సరసమైన ధరలకు కొనండి.</value>
+  </data>
+  <data name="SuccessMessage">
+    <value>మీ పంట వివరాలు విజయవంతంగా నమోదయ్యాయి!</value>
+  </data>
+  <data name="NoResults">
+    <value>సరిపోలే పంటలు కనిపించలేదు.</value>
+  </data>
+  <data name="NoCrops">
+    <value>ప్రస్తుతం పంటలు అందుబాటులో లేవు.</value>
+  </data>
+  <data name="DemoPrice">
+    <value>ఇది నమూనా అంచనా మాత్రమే. ప్రస్తుత మార్కెట్ ధర కాదు.</value>
+  </data>
+  <data name="PrivacyNotice">
+    <value>ఇది ఒక నమూనా వేదిక. సున్నితమైన వ్యక్తిగత సమాచారాన్ని నమోదు చేయవద్దు.</value>
+  </data>
+</root>
