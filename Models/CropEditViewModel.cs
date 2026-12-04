@@ -7,10 +7,13 @@ namespace AgriSmartAI.Models
         public int Id { get; set; }
 
         [Required(ErrorMessage = "RequiredField")]
+        public string Version { get; set; } = "";
+
+        [Required(ErrorMessage = "RequiredField")]
         [RegularExpression("^(Rice|Tomatoes|Potatoes|Other)$", ErrorMessage = "InvalidCrop")]
         public string CropName { get; set; } = "";
 
-        [Range(1, int.MaxValue, ErrorMessage = "InvalidRange")]
+        [Range(0, int.MaxValue, ErrorMessage = "InvalidRange")]
         public int Quantity { get; set; }
 
         [Range(typeof(decimal), "1", "999999999", ErrorMessage = "InvalidRange")]

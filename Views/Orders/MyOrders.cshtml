@@ -1,0 +1,77 @@
+@model IEnumerable<CropOrder>
+
+@{
+    ViewData["Title"] = T["MyOrders"].Value;
+}
+
+<div class="container py-4">
+
+    <h2 class="text-success mb-4">
+        @T["MyOrders"]
+    </h2>
+
+    <partial name="_OrderMessages" />
+
+    <a asp-controller="Home"
+       asp-action="Buyer"
+       class="btn btn-success mb-3">
+        @T["AvailableCrops"]
+    </a>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            @T["NoOrders"]
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead class="table-success">
+                    <tr>
+                        <th>ID</th>
+                        <th>@T["Crop"]</th>
+                        <th>@T["Farmer"]</th>
+                        <th>@T["Quantity"]</th>
+                        <th>@T["Price"]</th>
+                        <th>@T["TotalAmount"]</th>
+                        <th>@T["OrderStatus"]</th>
+                        <th>@T["Actions"]</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @foreach (var order in Model)
+                    {
+                        <tr>
+                            <td>#@order.Id</td>
+                            <td>@T[order.CropName]</td>
+                            <td>@order.Farmer.FullName</td>
+                            <td>@order.Quantity @T["KgUnit"]</td>
+                            <td>₹@order.UnitPrice.ToString("N2")</td>
+                            <td>₹@order.TotalAmount.ToString("N2")</td>
+                            <td>
+                                @T[order.Status.ToString()]
+                            </td>
+                            <td>
+                                @if (order.Status == OrderStatus.Pending)
+                                {
+                                    <form asp-action="Cancel"
+                                          asp-route-id="@order.Id"
+                                          method="post">
+
+                                        <button type="submit"
+                                                class="btn btn-outline-danger btn-sm">
+                                            @T["Cancel"]
+                                        </button>
+                                    </form>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

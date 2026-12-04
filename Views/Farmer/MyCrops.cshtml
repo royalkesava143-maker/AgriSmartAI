@@ -1,10 +1,17 @@
-﻿@model IEnumerable<AgriSmartAI.Models.Crop>
+@model IEnumerable<AgriSmartAI.Models.Crop>
 
 @{
     ViewData["Title"] = T["MyCrops"].Value;
 }
 
 <div class="container py-4">
+
+    @if (TempData["OrderError"] is string orderError)
+    {
+        <div class="alert alert-warning">
+            @T[orderError]
+        </div>
+    }
 
     <div class="d-flex flex-wrap justify-content-between
         align-items-center mb-4 gap-2">
@@ -67,7 +74,7 @@
                 </p>
 
                 <h2 class="text-success">
-                    @Model.Sum(c => (long)c.Quantity) KG
+                    @Model.Sum(c => (long)c.Quantity) @T["KgUnit"]
                 </h2>
 
             </div>
@@ -107,15 +114,13 @@
 
                     <tr>
                         <th>@T["CropName"]</th>
-                        <th>@T["Quantity"] (KG)</th>+
-                        <th>@T["Price"] / KG</th>
+                        <th>@T["Quantity"]</th>
+                        <th>@T["Price"]</th>
                         <th>@T["Location"]</th>
                         <th>@T["Actions"]</th>
                     </tr>
 
-                </thead>
-                Edit
-                <tbody>
+                </thead> <tbody>
 
                     @foreach (var crop in Model)
                     {

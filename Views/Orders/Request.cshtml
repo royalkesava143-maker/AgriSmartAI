@@ -1,0 +1,101 @@
+@model OrderRequestViewModel
+
+@{
+    ViewData["Title"] = T["RequestOrder"].Value;
+}
+
+<div class="container py-4">
+    <div class="card shadow-sm border-0 mx-auto p-4"
+         style="max-width:650px">
+
+        <h2 class="text-success mb-4">
+            @T["RequestOrder"]
+        </h2>
+
+        <dl class="row">
+            <dt class="col-6">@T["CropName"]</dt>
+            <dd class="col-6">@T[Model.CropName]</dd>
+
+            <dt class="col-6">@T["Farmer"]</dt>
+            <dd class="col-6">@Model.FarmerName</dd>
+
+            <dt class="col-6">@T["AvailableStock"]</dt>
+            <dd class="col-6">@Model.AvailableQuantity @T["KgUnit"]</dd>
+
+            <dt class="col-6">@T["Price"]</dt>
+            <dd class="col-6">₹@Model.UnitPrice.ToString("N2")</dd>
+        </dl>
+
+        <form asp-controller="Orders"
+              asp-action="Request"
+              asp-route-id="@Model.CropId"
+              method="post">
+
+            <div asp-validation-summary="All"
+                 class="text-danger"></div>
+
+            <input type="hidden" name="requestId" value="@Model.RequestId" />
+            <input type="hidden"
+                   name="quotedPrice"
+                   value="@Model.UnitPrice.ToString(CultureInfo.CurrentCulture)" />
+
+            <div class="mb-3">
+                <label asp-for="Quantity"
+                       class="form-label">
+                    @T["Quantity"]
+                </label>
+
+                <input asp-for="Quantity"
+                       id="orderQuantity"
+                       type="number"
+                       min="1"
+                       max="@Model.AvailableQuantity"
+                       required
+                       class="form-control" />
+
+                <span asp-validation-for="Quantity"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="alert alert-success">
+                <strong>@T["TotalAmount"]:</strong>
+                ₹<span id="orderTotal">0.00</span>
+            </div>
+
+            <p class="text-muted">
+                @T["OrderNotice"]
+            </p>
+
+            <button type="submit"
+                    class="btn btn-success">
+                @T["RequestOrder"]
+            </button>
+
+            <a asp-controller="Home"
+               asp-action="Buyer"
+               class="btn btn-secondary">
+                @T["Cancel"]
+            </a>
+        </form>
+    </div>
+</div>
+
+<script>
+    (() => {
+        const price = @Model.UnitPrice.ToString(CultureInfo.InvariantCulture);
+        const quantity = document.getElementById("orderQuantity");
+        const total = document.getElementById("orderTotal");
+
+        function calculateTotal() {
+            const value = Number(quantity.value);
+
+            total.textContent =
+                Number.isInteger(value) && value > 0
+                ? (value * price).toFixed(2)
+                : "0.00";
+        }
+
+        quantity.addEventListener("input", calculateTotal);
+        calculateTotal();
+    })();
+</script>

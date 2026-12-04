@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>अनुमत सीमा में मान दर्ज करें।</value>
   </data>
+  <data name="RequestOrder">
+    <value>ऑर्डर भेजें</value>
+  </data>
+  <data name="MyOrders">
+    <value>मेरे ऑर्डर</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>प्राप्त ऑर्डर</value>
+  </data>
+  <data name="AvailableStock">
+    <value>उपलब्ध स्टॉक</value>
+  </data>
+  <data name="TotalAmount">
+    <value>कुल राशि</value>
+  </data>
+  <data name="OrderStatus">
+    <value>ऑर्डर की स्थिति</value>
+  </data>
+  <data name="Pending">
+    <value>लंबित</value>
+  </data>
+  <data name="Accepted">
+    <value>स्वीकृत</value>
+  </data>
+  <data name="Rejected">
+    <value>अस्वीकृत</value>
+  </data>
+  <data name="Cancelled">
+    <value>रद्द</value>
+  </data>
+  <data name="Accept">
+    <value>स्वीकार करें</value>
+  </data>
+  <data name="Reject">
+    <value>अस्वीकार करें</value>
+  </data>
+  <data name="NoOrders">
+    <value>अभी कोई ऑर्डर नहीं है।</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>ऑर्डर अनुरोध सफलतापूर्वक भेजा गया।</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>ऑर्डर सफलतापूर्वक स्वीकार किया गया।</value>
+  </data>
+  <data name="OrderRejected">
+    <value>ऑर्डर अस्वीकार किया गया।</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>ऑर्डर रद्द किया गया।</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>मांगी गई मात्रा उपलब्ध नहीं है।</value>
+  </data>
+  <data name="OrderConflict">
+    <value>जानकारी बदल गई हो सकती है। पेज रीफ्रेश करके पुनः प्रयास करें।</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>इस फसल के ऑर्डर मौजूद हैं, इसलिए इसे हटाया नहीं जा सकता।</value>
+  </data>
+  <data name="Unavailable">
+    <value>उपलब्ध नहीं</value>
+  </data>
+  <data name="OrderNotice">
+    <value>यह केवल ऑर्डर अनुरोध है। कोई ऑनलाइन भुगतान नहीं लिया जाता।</value>
+  </data>
+  <data name="PriceChanged">
+    <value>कीमत बदल गई है। भेजने से पहले नई कीमत देखें।</value>
+  </data>
+  <data name="KgUnit">
+    <value>किलो</value>
+  </data>
 </root>

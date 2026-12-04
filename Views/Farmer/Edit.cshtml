@@ -1,4 +1,4 @@
-﻿@model AgriSmartAI.Models.CropEditViewModel
+@model AgriSmartAI.Models.CropEditViewModel
 
 @{
     ViewData["Title"] = T["EditCrop"].Value;
@@ -24,6 +24,7 @@
                           method="post">
 
                         <input asp-for="Id" type="hidden" />
+                        <input asp-for="Version" type="hidden" />
 
                         <div asp-validation-summary="All"
                              class="text-danger">
@@ -70,13 +71,13 @@
                             <label asp-for="Quantity"
                                    class="form-label">
 
-                                @T["Quantity"] (KG)
+                                @T["Quantity"]
 
                             </label>
 
                             <input asp-for="Quantity"
                                    type="number"
-                                   min="1"
+                                   min="0"
                                    class="form-control" />
 
                             <span asp-validation-for="Quantity"
@@ -90,7 +91,7 @@
                             <label asp-for="Price"
                                    class="form-label">
 
-                                @T["Price"] / KG
+                                @T["Price"]
 
                             </label>
 

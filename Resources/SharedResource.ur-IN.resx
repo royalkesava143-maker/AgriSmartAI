@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>مجاز حد کے اندر قدر درج کریں۔</value>
   </data>
+  <data name="RequestOrder">
+    <value>آرڈر بھیجیں</value>
+  </data>
+  <data name="MyOrders">
+    <value>میرے آرڈرز</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>موصولہ آرڈرز</value>
+  </data>
+  <data name="AvailableStock">
+    <value>دستیاب ذخیرہ</value>
+  </data>
+  <data name="TotalAmount">
+    <value>کل رقم</value>
+  </data>
+  <data name="OrderStatus">
+    <value>آرڈر کی حیثیت</value>
+  </data>
+  <data name="Pending">
+    <value>زیر التوا</value>
+  </data>
+  <data name="Accepted">
+    <value>منظور شدہ</value>
+  </data>
+  <data name="Rejected">
+    <value>مسترد شدہ</value>
+  </data>
+  <data name="Cancelled">
+    <value>منسوخ شدہ</value>
+  </data>
+  <data name="Accept">
+    <value>قبول کریں</value>
+  </data>
+  <data name="Reject">
+    <value>مسترد کریں</value>
+  </data>
+  <data name="NoOrders">
+    <value>ابھی کوئی آرڈر نہیں ہے۔</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>آرڈر کی درخواست کامیابی سے بھیج دی گئی۔</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>آرڈر کامیابی سے قبول کر لیا گیا۔</value>
+  </data>
+  <data name="OrderRejected">
+    <value>آرڈر مسترد کر دیا گیا۔</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>آرڈر منسوخ کر دیا گیا۔</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>مطلوبہ مقدار دستیاب نہیں ہے۔</value>
+  </data>
+  <data name="OrderConflict">
+    <value>معلومات تبدیل ہو سکتی ہیں۔ صفحہ ریفریش کرکے دوبارہ کوشش کریں۔</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>اس فصل کے آرڈرز کی تاریخ موجود ہے، اس لیے اسے حذف نہیں کیا جا سکتا۔</value>
+  </data>
+  <data name="Unavailable">
+    <value>دستیاب نہیں</value>
+  </data>
+  <data name="OrderNotice">
+    <value>یہ صرف آرڈر کی درخواست ہے۔ کوئی آن لائن ادائیگی وصول نہیں کی جاتی۔</value>
+  </data>
+  <data name="PriceChanged">
+    <value>قیمت تبدیل ہو گئی ہے۔ بھیجنے سے پہلے نئی قیمت دیکھیں۔</value>
+  </data>
+  <data name="KgUnit">
+    <value>کلو</value>
+  </data>
 </root>

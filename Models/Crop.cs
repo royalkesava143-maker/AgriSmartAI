@@ -30,5 +30,9 @@ namespace AgriSmartAI.Models
         public string? FarmerId { get; set; }
 
         public ApplicationUser? Farmer { get; set; }
+
+        [Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidateNever]
+        [Timestamp]
+        public byte[] RowVersion { get; set; } = null!;
     }
 }

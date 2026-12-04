@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਸੀਮਾ ਵਿੱਚ ਮੁੱਲ ਦਰਜ ਕਰੋ।</value>
   </data>
+  <data name="RequestOrder">
+    <value>ਆਰਡਰ ਭੇਜੋ</value>
+  </data>
+  <data name="MyOrders">
+    <value>ਮੇਰੇ ਆਰਡਰ</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>ਪ੍ਰਾਪਤ ਆਰਡਰ</value>
+  </data>
+  <data name="AvailableStock">
+    <value>ਉਪਲਬਧ ਸਟਾਕ</value>
+  </data>
+  <data name="TotalAmount">
+    <value>ਕੁੱਲ ਰਕਮ</value>
+  </data>
+  <data name="OrderStatus">
+    <value>ਆਰਡਰ ਦੀ ਸਥਿਤੀ</value>
+  </data>
+  <data name="Pending">
+    <value>ਬਕਾਇਆ</value>
+  </data>
+  <data name="Accepted">
+    <value>ਸਵੀਕਾਰ ਕੀਤਾ</value>
+  </data>
+  <data name="Rejected">
+    <value>ਅਸਵੀਕਾਰ ਕੀਤਾ</value>
+  </data>
+  <data name="Cancelled">
+    <value>ਰੱਦ ਕੀਤਾ</value>
+  </data>
+  <data name="Accept">
+    <value>ਸਵੀਕਾਰ ਕਰੋ</value>
+  </data>
+  <data name="Reject">
+    <value>ਅਸਵੀਕਾਰ ਕਰੋ</value>
+  </data>
+  <data name="NoOrders">
+    <value>ਅਜੇ ਕੋਈ ਆਰਡਰ ਨਹੀਂ ਹੈ।</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>ਆਰਡਰ ਦੀ ਬੇਨਤੀ ਸਫਲਤਾਪੂਰਵਕ ਭੇਜੀ ਗਈ।</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>ਆਰਡਰ ਸਫਲਤਾਪੂਰਵਕ ਸਵੀਕਾਰ ਕੀਤਾ ਗਿਆ।</value>
+  </data>
+  <data name="OrderRejected">
+    <value>ਆਰਡਰ ਅਸਵੀਕਾਰ ਕੀਤਾ ਗਿਆ।</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>ਆਰਡਰ ਰੱਦ ਕੀਤਾ ਗਿਆ।</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>ਮੰਗੀ ਗਈ ਮਾਤਰਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</value>
+  </data>
+  <data name="OrderConflict">
+    <value>ਜਾਣਕਾਰੀ ਬਦਲ ਗਈ ਹੋ ਸਕਦੀ ਹੈ। ਪੰਨਾ ਰਿਫ੍ਰੈਸ਼ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>ਇਸ ਫਸਲ ਦਾ ਆਰਡਰ ਇਤਿਹਾਸ ਹੋਣ ਕਾਰਨ ਇਸ ਨੂੰ ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।</value>
+  </data>
+  <data name="Unavailable">
+    <value>ਉਪਲਬਧ ਨਹੀਂ</value>
+  </data>
+  <data name="OrderNotice">
+    <value>ਇਹ ਸਿਰਫ਼ ਆਰਡਰ ਦੀ ਬੇਨਤੀ ਹੈ। ਕੋਈ ਆਨਲਾਈਨ ਭੁਗਤਾਨ ਨਹੀਂ ਲਿਆ ਜਾਂਦਾ।</value>
+  </data>
+  <data name="PriceChanged">
+    <value>ਕੀਮਤ ਬਦਲ ਗਈ ਹੈ। ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਨਵੀਂ ਕੀਮਤ ਦੇਖੋ।</value>
+  </data>
+  <data name="KgUnit">
+    <value>ਕਿਲੋ</value>
+  </data>
 </root>

@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>അനുവദിച്ച പരിധിക്കുള്ളിൽ മൂല്യം നൽകുക.</value>
   </data>
+  <data name="RequestOrder">
+    <value>ഓർഡർ അയയ്ക്കുക</value>
+  </data>
+  <data name="MyOrders">
+    <value>എന്റെ ഓർഡറുകൾ</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>ലഭിച്ച ഓർഡറുകൾ</value>
+  </data>
+  <data name="AvailableStock">
+    <value>ലഭ്യമായ സ്റ്റോക്ക്</value>
+  </data>
+  <data name="TotalAmount">
+    <value>ആകെ തുക</value>
+  </data>
+  <data name="OrderStatus">
+    <value>ഓർഡർ നില</value>
+  </data>
+  <data name="Pending">
+    <value>തീരുമാനമായിട്ടില്ല</value>
+  </data>
+  <data name="Accepted">
+    <value>സ്വീകരിച്ചു</value>
+  </data>
+  <data name="Rejected">
+    <value>നിരസിച്ചു</value>
+  </data>
+  <data name="Cancelled">
+    <value>റദ്ദാക്കി</value>
+  </data>
+  <data name="Accept">
+    <value>സ്വീകരിക്കുക</value>
+  </data>
+  <data name="Reject">
+    <value>നിരസിക്കുക</value>
+  </data>
+  <data name="NoOrders">
+    <value>ഇതുവരെ ഓർഡറുകളില്ല.</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>ഓർഡർ അഭ്യർത്ഥന വിജയകരമായി അയച്ചു.</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>ഓർഡർ വിജയകരമായി സ്വീകരിച്ചു.</value>
+  </data>
+  <data name="OrderRejected">
+    <value>ഓർഡർ നിരസിച്ചു.</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>ഓർഡർ റദ്ദാക്കി.</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>ആവശ്യപ്പെട്ട അളവ് ലഭ്യമല്ല.</value>
+  </data>
+  <data name="OrderConflict">
+    <value>വിവരങ്ങൾ മാറിയിരിക്കാം. പേജ് പുതുക്കി വീണ്ടും ശ്രമിക്കുക.</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>ഈ വിളയ്ക്ക് ഓർഡർ ചരിത്രമുള്ളതിനാൽ ഇല്ലാതാക്കാൻ കഴിയില്ല.</value>
+  </data>
+  <data name="Unavailable">
+    <value>ലഭ്യമല്ല</value>
+  </data>
+  <data name="OrderNotice">
+    <value>ഇത് ഒരു ഓർഡർ അഭ്യർത്ഥന മാത്രമാണ്. ഓൺലൈൻ പണം ഈടാക്കില്ല.</value>
+  </data>
+  <data name="PriceChanged">
+    <value>വില മാറിയിട്ടുണ്ട്. അയയ്ക്കുന്നതിന് മുമ്പ് പുതിയ വില പരിശോധിക്കുക.</value>
+  </data>
+  <data name="KgUnit">
+    <value>കിലോ</value>
+  </data>
 </root>

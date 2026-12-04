@@ -1,4 +1,4 @@
-﻿@model IEnumerable<AgriSmartAI.Models.Crop>
+@model IEnumerable<AgriSmartAI.Models.Crop>
 
 @{
     ViewData["Title"] = T["AvailableCrops"].Value;
@@ -56,6 +56,7 @@
                         <th>@T["Quantity"]</th>
                         <th>@T["Price"]</th>
                         <th>@T["Location"]</th>
+                        <th>@T["Actions"]</th>
                     </tr>
                 </thead>
 
@@ -70,6 +71,27 @@
                             <td>@crop.Quantity</td>
                             <td>₹@crop.Price</td>
                             <td>@crop.Location</td>
+                            <td>
+                                @if (crop.FarmerId != null && crop.Quantity > 0)
+                                {
+                                    @if (User.IsInRole("Buyer") ||
+                                         User.Identity?.IsAuthenticated != true)
+                                    {
+                                        <a asp-controller="Orders"
+                                           asp-action="Request"
+                                           asp-route-id="@crop.Id"
+                                           class="btn btn-success btn-sm">
+                                            @T["RequestOrder"]
+                                        </a>
+                                    }
+                                }
+                                else
+                                {
+                                    <span class="text-muted">
+                                        @T["Unavailable"]
+                                    </span>
+                                }
+                            </td>
 
                         </tr>
                     }
@@ -95,11 +117,14 @@
 
     <div class="text-center mt-4">
 
-        <a asp-controller="Home"
+        @if (User.IsInRole("Farmer"))
+        {
+            <a asp-controller="Home"
            asp-action="AddCrop"
            class="btn btn-success">
             🌾 @T["AddCrop"]
         </a>
+        }
 
         <a asp-controller="Home"
            asp-action="Index"

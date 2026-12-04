@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>ଅନୁମୋଦିତ ସୀମା ମଧ୍ୟରେ ମୂଲ୍ୟ ଦିଅନ୍ତୁ।</value>
   </data>
+  <data name="RequestOrder">
+    <value>ଅର୍ଡର ପଠାନ୍ତୁ</value>
+  </data>
+  <data name="MyOrders">
+    <value>ମୋର ଅର୍ଡର</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>ପ୍ରାପ୍ତ ଅର୍ଡର</value>
+  </data>
+  <data name="AvailableStock">
+    <value>ଉପଲବ୍ଧ ମହଜୁଦ</value>
+  </data>
+  <data name="TotalAmount">
+    <value>ମୋଟ ରାଶି</value>
+  </data>
+  <data name="OrderStatus">
+    <value>ଅର୍ଡର ସ୍ଥିତି</value>
+  </data>
+  <data name="Pending">
+    <value>ବିଚାରାଧୀନ</value>
+  </data>
+  <data name="Accepted">
+    <value>ଗ୍ରହଣ କରାଯାଇଛି</value>
+  </data>
+  <data name="Rejected">
+    <value>ପ୍ରତ୍ୟାଖ୍ୟାନ କରାଯାଇଛି</value>
+  </data>
+  <data name="Cancelled">
+    <value>ବାତିଲ ହୋଇଛି</value>
+  </data>
+  <data name="Accept">
+    <value>ଗ୍ରହଣ କରନ୍ତୁ</value>
+  </data>
+  <data name="Reject">
+    <value>ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ</value>
+  </data>
+  <data name="NoOrders">
+    <value>ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଅର୍ଡର ନାହିଁ।</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>ଅର୍ଡର ଅନୁରୋଧ ସଫଳତାର ସହ ପଠାଯାଇଛି।</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>ଅର୍ଡର ସଫଳତାର ସହ ଗ୍ରହଣ କରାଯାଇଛି।</value>
+  </data>
+  <data name="OrderRejected">
+    <value>ଅର୍ଡର ପ୍ରତ୍ୟାଖ୍ୟାନ କରାଯାଇଛି।</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>ଅର୍ଡର ବାତିଲ ହୋଇଛି।</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>ଅନୁରୋଧ କରାଯାଇଥିବା ପରିମାଣ ଉପଲବ୍ଧ ନାହିଁ।</value>
+  </data>
+  <data name="OrderConflict">
+    <value>ସୂଚନା ବଦଳିଥାଇପାରେ। ପୃଷ୍ଠା ରିଫ୍ରେସ୍ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>ଏହି ଫସଲର ଅର୍ଡର ଇତିହାସ ଥିବାରୁ ଏହାକୁ ବିଲୋପ କରିହେବ ନାହିଁ।</value>
+  </data>
+  <data name="Unavailable">
+    <value>ଉପଲବ୍ଧ ନାହିଁ</value>
+  </data>
+  <data name="OrderNotice">
+    <value>ଏହା କେବଳ ଅର୍ଡର ଅନୁରୋଧ। ଅନଲାଇନ୍ ଦେୟ ନିଆଯାଏ ନାହିଁ।</value>
+  </data>
+  <data name="PriceChanged">
+    <value>ମୂଲ୍ୟ ବଦଳିଛି। ପଠାଇବା ପୂର୍ବରୁ ନୂଆ ମୂଲ୍ୟ ଦେଖନ୍ତୁ।</value>
+  </data>
+  <data name="KgUnit">
+    <value>କିଲୋ</value>
+  </data>
 </root>

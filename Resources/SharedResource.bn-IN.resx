@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>অনুমোদিত সীমার মধ্যে মান লিখুন।</value>
   </data>
+  <data name="RequestOrder">
+    <value>অর্ডার পাঠান</value>
+  </data>
+  <data name="MyOrders">
+    <value>আমার অর্ডার</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>প্রাপ্ত অর্ডার</value>
+  </data>
+  <data name="AvailableStock">
+    <value>উপলব্ধ মজুত</value>
+  </data>
+  <data name="TotalAmount">
+    <value>মোট মূল্য</value>
+  </data>
+  <data name="OrderStatus">
+    <value>অর্ডারের অবস্থা</value>
+  </data>
+  <data name="Pending">
+    <value>অপেক্ষমাণ</value>
+  </data>
+  <data name="Accepted">
+    <value>গৃহীত</value>
+  </data>
+  <data name="Rejected">
+    <value>প্রত্যাখ্যাত</value>
+  </data>
+  <data name="Cancelled">
+    <value>বাতিল</value>
+  </data>
+  <data name="Accept">
+    <value>গ্রহণ করুন</value>
+  </data>
+  <data name="Reject">
+    <value>প্রত্যাখ্যান করুন</value>
+  </data>
+  <data name="NoOrders">
+    <value>এখনও কোনো অর্ডার নেই।</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>অর্ডারের অনুরোধ সফলভাবে পাঠানো হয়েছে।</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>অর্ডার সফলভাবে গৃহীত হয়েছে।</value>
+  </data>
+  <data name="OrderRejected">
+    <value>অর্ডার প্রত্যাখ্যান করা হয়েছে।</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>অর্ডার বাতিল করা হয়েছে।</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>অনুরোধ করা পরিমাণ উপলব্ধ নেই।</value>
+  </data>
+  <data name="OrderConflict">
+    <value>তথ্য পরিবর্তিত হতে পারে। পৃষ্ঠা রিফ্রেশ করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>এই ফসলের অর্ডার ইতিহাস থাকায় এটি মুছে ফেলা যাবে না।</value>
+  </data>
+  <data name="Unavailable">
+    <value>উপলব্ধ নেই</value>
+  </data>
+  <data name="OrderNotice">
+    <value>এটি শুধুমাত্র অর্ডারের অনুরোধ। অনলাইনে কোনো টাকা নেওয়া হয় না।</value>
+  </data>
+  <data name="PriceChanged">
+    <value>দাম পরিবর্তিত হয়েছে। পাঠানোর আগে নতুন দাম দেখুন।</value>
+  </data>
+  <data name="KgUnit">
+    <value>কেজি</value>
+  </data>
 </root>

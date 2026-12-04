@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>அனுமதிக்கப்பட்ட வரம்பில் மதிப்பை உள்ளிடவும்.</value>
   </data>
+  <data name="RequestOrder">
+    <value>ஆர்டர் அனுப்பவும்</value>
+  </data>
+  <data name="MyOrders">
+    <value>எனது ஆர்டர்கள்</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>பெறப்பட்ட ஆர்டர்கள்</value>
+  </data>
+  <data name="AvailableStock">
+    <value>கையிருப்பு</value>
+  </data>
+  <data name="TotalAmount">
+    <value>மொத்தத் தொகை</value>
+  </data>
+  <data name="OrderStatus">
+    <value>ஆர்டர் நிலை</value>
+  </data>
+  <data name="Pending">
+    <value>நிலுவையில்</value>
+  </data>
+  <data name="Accepted">
+    <value>ஏற்கப்பட்டது</value>
+  </data>
+  <data name="Rejected">
+    <value>நிராகரிக்கப்பட்டது</value>
+  </data>
+  <data name="Cancelled">
+    <value>ரத்து செய்யப்பட்டது</value>
+  </data>
+  <data name="Accept">
+    <value>ஏற்கவும்</value>
+  </data>
+  <data name="Reject">
+    <value>நிராகரிக்கவும்</value>
+  </data>
+  <data name="NoOrders">
+    <value>இதுவரை ஆர்டர்கள் இல்லை.</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>ஆர்டர் கோரிக்கை வெற்றிகரமாக அனுப்பப்பட்டது.</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>ஆர்டர் வெற்றிகரமாக ஏற்கப்பட்டது.</value>
+  </data>
+  <data name="OrderRejected">
+    <value>ஆர்டர் நிராகரிக்கப்பட்டது.</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>ஆர்டர் ரத்து செய்யப்பட்டது.</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>கோரிய அளவு கிடைக்கவில்லை.</value>
+  </data>
+  <data name="OrderConflict">
+    <value>தகவல் மாறியிருக்கலாம். பக்கத்தைப் புதுப்பித்து மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>இந்தப் பயிருக்கு ஆர்டர் வரலாறு உள்ளதால் நீக்க முடியாது.</value>
+  </data>
+  <data name="Unavailable">
+    <value>கிடைக்கவில்லை</value>
+  </data>
+  <data name="OrderNotice">
+    <value>இது ஆர்டர் கோரிக்கை மட்டுமே. ஆன்லைன் பணம் வசூலிக்கப்படாது.</value>
+  </data>
+  <data name="PriceChanged">
+    <value>விலை மாறியுள்ளது. அனுப்புவதற்கு முன் புதிய விலையைச் சரிபார்க்கவும்.</value>
+  </data>
+  <data name="KgUnit">
+    <value>கிலோ</value>
+  </data>
 </root>

@@ -1,0 +1,89 @@
+@model IEnumerable<CropOrder>
+
+@{
+    ViewData["Title"] = T["IncomingOrders"].Value;
+}
+
+<div class="container py-4">
+
+    <h2 class="text-success mb-4">
+        @T["IncomingOrders"]
+    </h2>
+
+    <partial name="_OrderMessages" />
+
+    <a asp-controller="Farmer"
+       asp-action="MyCrops"
+       class="btn btn-outline-success mb-3">
+        @T["MyCrops"]
+    </a>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            @T["NoOrders"]
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+
+                <thead class="table-success">
+                    <tr>
+                        <th>ID</th>
+                        <th>@T["Buyer"]</th>
+                        <th>@T["Crop"]</th>
+                        <th>@T["Quantity"]</th>
+                        <th>@T["Price"]</th>
+                        <th>@T["TotalAmount"]</th>
+                        <th>@T["OrderStatus"]</th>
+                        <th>@T["Actions"]</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @foreach (var order in Model)
+                    {
+                        <tr>
+                            <td>#@order.Id</td>
+                            <td>@order.Buyer.FullName</td>
+                            <td>@T[order.CropName]</td>
+                            <td>@order.Quantity @T["KgUnit"]</td>
+                            <td>₹@order.UnitPrice.ToString("N2")</td>
+                            <td>₹@order.TotalAmount.ToString("N2")</td>
+                            <td>@T[order.Status.ToString()]</td>
+
+                            <td>
+                                @if (order.Status == OrderStatus.Pending)
+                                {
+                                    <div class="d-flex gap-2">
+
+                                        <form asp-action="Accept"
+                                              asp-route-id="@order.Id"
+                                              method="post">
+                                            <button type="submit"
+                                                    class="btn btn-success btn-sm">
+                                                @T["Accept"]
+                                            </button>
+                                        </form>
+
+                                        <form asp-action="Reject"
+                                              asp-route-id="@order.Id"
+                                              method="post">
+                                            <button type="submit"
+                                                    class="btn btn-outline-danger btn-sm">
+                                                @T["Reject"]
+                                            </button>
+                                        </form>
+
+                                    </div>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

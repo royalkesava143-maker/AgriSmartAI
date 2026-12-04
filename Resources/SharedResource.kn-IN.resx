@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>ಅನುಮತಿಸಿದ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಮೌಲ್ಯವನ್ನು ನಮೂದಿಸಿ.</value>
   </data>
+  <data name="RequestOrder">
+    <value>ಆರ್ಡರ್ ಕಳುಹಿಸಿ</value>
+  </data>
+  <data name="MyOrders">
+    <value>ನನ್ನ ಆರ್ಡರ್‌ಗಳು</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>ಬಂದ ಆರ್ಡರ್‌ಗಳು</value>
+  </data>
+  <data name="AvailableStock">
+    <value>ಲಭ್ಯವಿರುವ ದಾಸ್ತಾನು</value>
+  </data>
+  <data name="TotalAmount">
+    <value>ಒಟ್ಟು ಮೊತ್ತ</value>
+  </data>
+  <data name="OrderStatus">
+    <value>ಆರ್ಡರ್ ಸ್ಥಿತಿ</value>
+  </data>
+  <data name="Pending">
+    <value>ಬಾಕಿ ಇದೆ</value>
+  </data>
+  <data name="Accepted">
+    <value>ಸ್ವೀಕರಿಸಲಾಗಿದೆ</value>
+  </data>
+  <data name="Rejected">
+    <value>ತಿರಸ್ಕರಿಸಲಾಗಿದೆ</value>
+  </data>
+  <data name="Cancelled">
+    <value>ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ</value>
+  </data>
+  <data name="Accept">
+    <value>ಸ್ವೀಕರಿಸಿ</value>
+  </data>
+  <data name="Reject">
+    <value>ತಿರಸ್ಕರಿಸಿ</value>
+  </data>
+  <data name="NoOrders">
+    <value>ಇನ್ನೂ ಯಾವುದೇ ಆರ್ಡರ್‌ಗಳಿಲ್ಲ.</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>ಆರ್ಡರ್ ವಿನಂತಿಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಕಳುಹಿಸಲಾಗಿದೆ.</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>ಆರ್ಡರ್ ಯಶಸ್ವಿಯಾಗಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ.</value>
+  </data>
+  <data name="OrderRejected">
+    <value>ಆರ್ಡರ್ ತಿರಸ್ಕರಿಸಲಾಗಿದೆ.</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>ಆರ್ಡರ್ ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ.</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>ಕೋರಿದ ಪ್ರಮಾಣ ಲಭ್ಯವಿಲ್ಲ.</value>
+  </data>
+  <data name="OrderConflict">
+    <value>ಮಾಹಿತಿ ಬದಲಾಗಿರಬಹುದು. ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>ಈ ಬೆಳೆಗೆ ಆರ್ಡರ್ ಇತಿಹಾಸ ಇರುವುದರಿಂದ ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</value>
+  </data>
+  <data name="Unavailable">
+    <value>ಲಭ್ಯವಿಲ್ಲ</value>
+  </data>
+  <data name="OrderNotice">
+    <value>ಇದು ಆರ್ಡರ್ ವಿನಂತಿ ಮಾತ್ರ. ಆನ್‌ಲೈನ್ ಪಾವತಿಯನ್ನು ಪಡೆಯುವುದಿಲ್ಲ.</value>
+  </data>
+  <data name="PriceChanged">
+    <value>ಬೆಲೆ ಬದಲಾಗಿದೆ. ಕಳುಹಿಸುವ ಮೊದಲು ಹೊಸ ಬೆಲೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.</value>
+  </data>
+  <data name="KgUnit">
+    <value>ಕೆಜಿ</value>
+  </data>
 </root>

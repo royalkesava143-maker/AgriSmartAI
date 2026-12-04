@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>অনুমোদিত সীমাৰ ভিতৰত মান দিয়ক।</value>
   </data>
+  <data name="RequestOrder">
+    <value>অৰ্ডাৰ পঠিয়াওক</value>
+  </data>
+  <data name="MyOrders">
+    <value>মোৰ অৰ্ডাৰসমূহ</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>প্ৰাপ্ত অৰ্ডাৰসমূহ</value>
+  </data>
+  <data name="AvailableStock">
+    <value>উপলব্ধ মজুত</value>
+  </data>
+  <data name="TotalAmount">
+    <value>মুঠ ধনৰাশি</value>
+  </data>
+  <data name="OrderStatus">
+    <value>অৰ্ডাৰৰ স্থিতি</value>
+  </data>
+  <data name="Pending">
+    <value>অপেক্ষাৰত</value>
+  </data>
+  <data name="Accepted">
+    <value>গ্ৰহণ কৰা হৈছে</value>
+  </data>
+  <data name="Rejected">
+    <value>প্ৰত্যাখ্যান কৰা হৈছে</value>
+  </data>
+  <data name="Cancelled">
+    <value>বাতিল কৰা হৈছে</value>
+  </data>
+  <data name="Accept">
+    <value>গ্ৰহণ কৰক</value>
+  </data>
+  <data name="Reject">
+    <value>প্ৰত্যাখ্যান কৰক</value>
+  </data>
+  <data name="NoOrders">
+    <value>এতিয়ালৈকে কোনো অৰ্ডাৰ নাই।</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>অৰ্ডাৰৰ অনুৰোধ সফলতাৰে পঠিওৱা হৈছে।</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>অৰ্ডাৰ সফলতাৰে গ্ৰহণ কৰা হৈছে।</value>
+  </data>
+  <data name="OrderRejected">
+    <value>অৰ্ডাৰ প্ৰত্যাখ্যান কৰা হৈছে।</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>অৰ্ডাৰ বাতিল কৰা হৈছে।</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>অনুৰোধ কৰা পৰিমাণ উপলব্ধ নহয়।</value>
+  </data>
+  <data name="OrderConflict">
+    <value>তথ্য সলনি হ’ব পাৰে। পৃষ্ঠাটো ৰিফ্ৰেছ কৰি পুনৰ চেষ্টা কৰক।</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>এই শস্যৰ অৰ্ডাৰৰ ইতিহাস থকাৰ বাবে ইয়াক মচিব নোৱাৰি।</value>
+  </data>
+  <data name="Unavailable">
+    <value>উপলব্ধ নহয়</value>
+  </data>
+  <data name="OrderNotice">
+    <value>এয়া কেৱল অৰ্ডাৰৰ অনুৰোধ। অনলাইন পেমেণ্ট লোৱা নহয়।</value>
+  </data>
+  <data name="PriceChanged">
+    <value>মূল্য সলনি হৈছে। পঠিওৱাৰ আগতে নতুন মূল্য পৰীক্ষা কৰক।</value>
+  </data>
+  <data name="KgUnit">
+    <value>কিলো</value>
+  </data>
 </root>

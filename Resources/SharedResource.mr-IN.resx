@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>अनुमत मर्यादेत मूल्य प्रविष्ट करा.</value>
   </data>
+  <data name="RequestOrder">
+    <value>ऑर्डर पाठवा</value>
+  </data>
+  <data name="MyOrders">
+    <value>माझ्या ऑर्डर</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>प्राप्त ऑर्डर</value>
+  </data>
+  <data name="AvailableStock">
+    <value>उपलब्ध साठा</value>
+  </data>
+  <data name="TotalAmount">
+    <value>एकूण रक्कम</value>
+  </data>
+  <data name="OrderStatus">
+    <value>ऑर्डरची स्थिती</value>
+  </data>
+  <data name="Pending">
+    <value>प्रलंबित</value>
+  </data>
+  <data name="Accepted">
+    <value>स्वीकारले</value>
+  </data>
+  <data name="Rejected">
+    <value>नाकारले</value>
+  </data>
+  <data name="Cancelled">
+    <value>रद्द केले</value>
+  </data>
+  <data name="Accept">
+    <value>स्वीकारा</value>
+  </data>
+  <data name="Reject">
+    <value>नाकारा</value>
+  </data>
+  <data name="NoOrders">
+    <value>अद्याप कोणतीही ऑर्डर नाही.</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>ऑर्डर विनंती यशस्वीपणे पाठवली.</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>ऑर्डर यशस्वीपणे स्वीकारली.</value>
+  </data>
+  <data name="OrderRejected">
+    <value>ऑर्डर नाकारली.</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>ऑर्डर रद्द केली.</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>मागितलेले प्रमाण उपलब्ध नाही.</value>
+  </data>
+  <data name="OrderConflict">
+    <value>माहिती बदलली असू शकते. पृष्ठ रिफ्रेश करून पुन्हा प्रयत्न करा.</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>या पिकाचा ऑर्डर इतिहास असल्याने ते हटवता येत नाही.</value>
+  </data>
+  <data name="Unavailable">
+    <value>उपलब्ध नाही</value>
+  </data>
+  <data name="OrderNotice">
+    <value>ही केवळ ऑर्डर विनंती आहे. ऑनलाइन पैसे घेतले जात नाहीत.</value>
+  </data>
+  <data name="PriceChanged">
+    <value>किंमत बदलली आहे. पाठवण्यापूर्वी नवीन किंमत तपासा.</value>
+  </data>
+  <data name="KgUnit">
+    <value>किलो</value>
+  </data>
 </root>

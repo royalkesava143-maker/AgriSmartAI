@@ -1,4 +1,4 @@
-﻿@using Microsoft.AspNetCore.Identity
+@using Microsoft.AspNetCore.Identity
 @inject UserManager<AgriSmartAI.Models.ApplicationUser> UserManager
 @using Microsoft.Extensions.Localization
 @using System.Globalization
@@ -100,6 +100,12 @@
                            class="btn btn-outline-success btn-sm">
 
                             @T["MyCrops"]
+                        </a>
+
+                        <a asp-controller="Orders"
+                           asp-action="Incoming"
+                           class="btn btn-outline-success btn-sm">
+                            @T["IncomingOrders"]
 
                         </a>
                     }
@@ -108,6 +114,12 @@
                         <span class="badge bg-primary">
                             @T["Buyer"]
                         </span>
+
+                        <a asp-controller="Orders"
+                           asp-action="MyOrders"
+                           class="btn btn-outline-primary btn-sm">
+                            @T["MyOrders"]
+                        </a>
                     }
 
                     <form asp-controller="Account"

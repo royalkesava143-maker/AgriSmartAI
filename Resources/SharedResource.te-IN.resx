@@ -1,252 +1,91 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<root>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>2.0</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
-  </resheader>
-  <data name="Home" xml:space="preserve">
+<?xml version="1.0" encoding="utf-8"?><root><resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>2.0</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader><data name="Home" xml:space="preserve">
     <value>హోమ్</value>
-  </data>
-  <data name="Farmer" xml:space="preserve">
+  </data><data name="Farmer" xml:space="preserve">
     <value>రైతు</value>
-  </data>
-  <data name="Buyer" xml:space="preserve">
+  </data><data name="Buyer" xml:space="preserve">
     <value>కొనుగోలుదారు</value>
-  </data>
-  <data name="AddCrop" xml:space="preserve">
+  </data><data name="AddCrop" xml:space="preserve">
     <value>పంటను జోడించండి</value>
-  </data>
-  <data name="Search" xml:space="preserve">
+  </data><data name="Search" xml:space="preserve">
     <value>వెతకండి</value>
-  </data>
-  <data name="SelectLanguage" xml:space="preserve">
+  </data><data name="SelectLanguage" xml:space="preserve">
     <value>భాషను ఎంచుకోండి</value>
-  </data>
-  <data name="Privacy">
-    <value>గోప్యత</value>
-  </data>
-  <data name="FarmerName">
-    <value>రైతు పేరు</value>
-  </data>
-  <data name="CropName">
-    <value>పంట పేరు</value>
-  </data>
-  <data name="Rice">
-    <value>బియ్యం</value>
-  </data>
-  <data name="Tomatoes">
-    <value>టమాటాలు</value>
-  </data>
-  <data name="Potatoes">
-    <value>బంగాళాదుంపలు</value>
-  </data>
-  <data name="Other">
-    <value>ఇతర</value>
-  </data>
-  <data name="Quantity">
-    <value>పరిమాణం (కిలోలు)</value>
-  </data>
-  <data name="Price">
-    <value>కిలో ధర</value>
-  </data>
-  <data name="Location">
-    <value>ప్రాంతం</value>
-  </data>
-  <data name="Submit">
-    <value>పంట వివరాలు సమర్పించండి</value>
-  </data>
-  <data name="SelectCrop">
-    <value>పంటను ఎంచుకోండి</value>
-  </data>
-  <data name="AllCrops">
-    <value>అన్ని పంటలు</value>
-  </data>
-  <data name="Crop">
-    <value>పంట</value>
-  </data>
-  <data name="BuyNow">
-    <value>ఇప్పుడే కొనండి</value>
-  </data>
-  <data name="AvailableCrops">
-    <value>అందుబాటులో ఉన్న పంటలు</value>
-  </data>
-  <data name="FarmToHome">
-    <value>పొలం నుంచి ఇంటికి</value>
-  </data>
-  <data name="ExploreProducts">
-    <value>ఉత్పత్తులను చూడండి</value>
-  </data>
-  <data name="HeroTitle">
-    <value>రైతుల నుంచి నేరుగా మీకు</value>
-  </data>
-  <data name="HeroSubtitle">
-    <value>రైతులకు సాధికారత. వినియోగదారులతో అనుసంధానం.</value>
-  </data>
-  <data name="FreshProducts">
-    <value>తాజా వ్యవసాయ ఉత్పత్తులు</value>
-  </data>
-  <data name="FairPrices">
-    <value>రైతుల నుంచి నేరుగా సరసమైన ధరలకు కొనండి.</value>
-  </data>
-  <data name="SuccessMessage">
-    <value>మీ పంట వివరాలు విజయవంతంగా నమోదయ్యాయి!</value>
-  </data>
-  <data name="NoResults">
-    <value>సరిపోలే పంటలు కనిపించలేదు.</value>
-  </data>
-  <data name="NoCrops">
-    <value>ప్రస్తుతం పంటలు అందుబాటులో లేవు.</value>
-  </data>
-  <data name="DemoPrice">
-    <value>ఇది నమూనా అంచనా మాత్రమే. ప్రస్తుత మార్కెట్ ధర కాదు.</value>
-  </data>
-  <data name="PrivacyNotice">
-    <value>ఇది ఒక నమూనా వేదిక. సున్నితమైన వ్యక్తిగత సమాచారాన్ని నమోదు చేయవద్దు.</value>
-  </data>
-  <data name="Login" xml:space="preserve">
+  </data><data name="Privacy"><value>గోప్యత</value></data><data name="FarmerName"><value>రైతు పేరు</value></data><data name="CropName"><value>పంట పేరు</value></data><data name="Rice"><value>బియ్యం</value></data><data name="Tomatoes"><value>టమాటాలు</value></data><data name="Potatoes"><value>బంగాళాదుంపలు</value></data><data name="Other"><value>ఇతర</value></data><data name="Quantity"><value>పరిమాణం (కిలోలు)</value></data><data name="Price"><value>కిలో ధర</value></data><data name="Location"><value>ప్రాంతం</value></data><data name="Submit"><value>పంట వివరాలు సమర్పించండి</value></data><data name="SelectCrop"><value>పంటను ఎంచుకోండి</value></data><data name="AllCrops"><value>అన్ని పంటలు</value></data><data name="Crop"><value>పంట</value></data><data name="BuyNow"><value>ఇప్పుడే కొనండి</value></data><data name="AvailableCrops"><value>అందుబాటులో ఉన్న పంటలు</value></data><data name="FarmToHome"><value>పొలం నుంచి ఇంటికి</value></data><data name="ExploreProducts"><value>ఉత్పత్తులను చూడండి</value></data><data name="HeroTitle"><value>రైతుల నుంచి నేరుగా మీకు</value></data><data name="HeroSubtitle"><value>రైతులకు సాధికారత. వినియోగదారులతో అనుసంధానం.</value></data><data name="FreshProducts"><value>తాజా వ్యవసాయ ఉత్పత్తులు</value></data><data name="FairPrices"><value>రైతుల నుంచి నేరుగా సరసమైన ధరలకు కొనండి.</value></data><data name="SuccessMessage"><value>మీ పంట వివరాలు విజయవంతంగా నమోదయ్యాయి!</value></data><data name="NoResults"><value>సరిపోలే పంటలు కనిపించలేదు.</value></data><data name="NoCrops"><value>ప్రస్తుతం పంటలు అందుబాటులో లేవు.</value></data><data name="DemoPrice"><value>ఇది నమూనా అంచనా మాత్రమే. ప్రస్తుత మార్కెట్ ధర కాదు.</value></data><data name="PrivacyNotice"><value>ఇది ఒక నమూనా వేదిక. సున్నితమైన వ్యక్తిగత సమాచారాన్ని నమోదు చేయవద్దు.</value></data><data name="Login" xml:space="preserve">
     <value>లాగిన్</value>
-  </data>
-  <data name="Register" xml:space="preserve">
+  </data><data name="Register" xml:space="preserve">
     <value>నమోదు</value>
-  </data>
-  <data name="Logout" xml:space="preserve">
+  </data><data name="Logout" xml:space="preserve">
     <value>లాగౌట్</value>
-  </data>
-  <data name="FullName" xml:space="preserve">
+  </data><data name="FullName" xml:space="preserve">
     <value>పూర్తి పేరు</value>
-  </data>
-  <data name="EmailAddress" xml:space="preserve">
+  </data><data name="EmailAddress" xml:space="preserve">
     <value>ఈమెయిల్ చిరునామా</value>
-  </data>
-  <data name="MobileNumber" xml:space="preserve">
+  </data><data name="MobileNumber" xml:space="preserve">
     <value>మొబైల్ నంబర్</value>
-  </data>
-  <data name="Password" xml:space="preserve">
+  </data><data name="Password" xml:space="preserve">
     <value>పాస్‌వర్డ్</value>
-  </data>
-  <data name="ConfirmPassword" xml:space="preserve">
+  </data><data name="ConfirmPassword" xml:space="preserve">
     <value>పాస్‌వర్డ్ నిర్ధారించండి</value>
-  </data>
-  <data name="RegisterAs" xml:space="preserve">
+  </data><data name="RegisterAs" xml:space="preserve">
     <value>ఖాతా రకం</value>
-  </data>
-  <data name="CreateAccount" xml:space="preserve">
+  </data><data name="CreateAccount" xml:space="preserve">
     <value>ఖాతా సృష్టించండి</value>
-  </data>
-  <data name="WelcomeBack" xml:space="preserve">
+  </data><data name="WelcomeBack" xml:space="preserve">
     <value>మళ్లీ స్వాగతం</value>
-  </data>
-  <data name="RememberMe" xml:space="preserve">
+  </data><data name="RememberMe" xml:space="preserve">
     <value>నన్ను గుర్తుంచుకోండి</value>
-  </data>
-  <data name="MyCrops" xml:space="preserve">
+  </data><data name="MyCrops" xml:space="preserve">
     <value>నా పంటలు</value>
-  </data>
-  <data name="EditCrop" xml:space="preserve">
+  </data><data name="EditCrop" xml:space="preserve">
     <value>పంట వివరాలు మార్చండి</value>
-  </data>
-  <data name="DeleteCrop" xml:space="preserve">
+  </data><data name="DeleteCrop" xml:space="preserve">
     <value>పంటను తొలగించండి</value>
-  </data>
-  <data name="Edit" xml:space="preserve">
+  </data><data name="Edit" xml:space="preserve">
     <value>మార్చండి</value>
-  </data>
-  <data name="Delete" xml:space="preserve">
+  </data><data name="Delete" xml:space="preserve">
     <value>తొలగించండి</value>
-  </data>
-  <data name="Cancel" xml:space="preserve">
+  </data><data name="Cancel" xml:space="preserve">
     <value>రద్దు</value>
-  </data>
-  <data name="SaveChanges" xml:space="preserve">
+  </data><data name="SaveChanges" xml:space="preserve">
     <value>మార్పులు సేవ్ చేయండి</value>
-  </data>
-  <data name="ConfirmDelete" xml:space="preserve">
+  </data><data name="ConfirmDelete" xml:space="preserve">
     <value>తొలగింపును నిర్ధారించండి</value>
-  </data>
-  <data name="AccessDenied" xml:space="preserve">
+  </data><data name="AccessDenied" xml:space="preserve">
     <value>ప్రవేశం నిరాకరించబడింది</value>
-  </data>
-  <data name="BackToHome" xml:space="preserve">
+  </data><data name="BackToHome" xml:space="preserve">
     <value>హోమ్‌కు తిరిగి వెళ్లండి</value>
-  </data>
-  <data name="TotalListings" xml:space="preserve">
+  </data><data name="TotalListings" xml:space="preserve">
     <value>మొత్తం పంట నమోదులు</value>
-  </data>
-  <data name="TotalQuantity" xml:space="preserve">
+  </data><data name="TotalQuantity" xml:space="preserve">
     <value>మొత్తం పరిమాణం</value>
-  </data>
-  <data name="EstimatedListingValue" xml:space="preserve">
+  </data><data name="EstimatedListingValue" xml:space="preserve">
     <value>అంచనా పంటల విలువ</value>
-  </data>
-  <data name="Actions" xml:space="preserve">
+  </data><data name="Actions" xml:space="preserve">
     <value>చర్యలు</value>
-  </data>
-  <data name="CropUpdated" xml:space="preserve">
+  </data><data name="CropUpdated" xml:space="preserve">
     <value>పంట వివరాలు విజయవంతంగా మార్చబడ్డాయి.</value>
-  </data>
-  <data name="CropDeleted" xml:space="preserve">
+  </data><data name="CropDeleted" xml:space="preserve">
     <value>పంట విజయవంతంగా తొలగించబడింది.</value>
-  </data>
-  <data name="NoOwnCrops" xml:space="preserve">
+  </data><data name="NoOwnCrops" xml:space="preserve">
     <value>మీరు ఇంకా పంటలను జోడించలేదు.</value>
-  </data>
-  <data name="ManageCropListings" xml:space="preserve">
+  </data><data name="ManageCropListings" xml:space="preserve">
     <value>మీ పంట నమోదులను నిర్వహించండి</value>
-  </data>
-  <data name="PasswordInstructions" xml:space="preserve">
+  </data><data name="PasswordInstructions" xml:space="preserve">
     <value>కనీసం 8 అక్షరాలు, పెద్ద అక్షరం, చిన్న అక్షరం, సంఖ్య మరియు ప్రత్యేక గుర్తు ఉండాలి.</value>
-  </data>
-  <data name="AlreadyHaveAccount" xml:space="preserve">
+  </data><data name="AlreadyHaveAccount" xml:space="preserve">
     <value>ఇప్పటికే ఖాతా ఉందా?</value>
-  </data>
-  <data name="DontHaveAccount" xml:space="preserve">
+  </data><data name="DontHaveAccount" xml:space="preserve">
     <value>ఖాతా లేదా?</value>
-  </data>
-  <data name="DeleteWarning" xml:space="preserve">
+  </data><data name="DeleteWarning" xml:space="preserve">
     <value>మీరు ఈ పంట నమోదును తొలగించాలనుకుంటున్నారా? ఈ చర్యను తిరిగి మార్చలేరు.</value>
-  </data>
-  <data name="PermissionDenied" xml:space="preserve">
+  </data><data name="PermissionDenied" xml:space="preserve">
     <value>ఈ పేజీని చూడటానికి మీకు అనుమతి లేదు.</value>
-  </data>
-  <data name="InvalidLogin" xml:space="preserve">
+  </data><data name="InvalidLogin" xml:space="preserve">
     <value>లాగిన్ వివరాలు తప్పుగా ఉన్నాయి లేదా ఖాతా తాత్కాలికంగా అందుబాటులో లేదు.</value>
-  </data>
-  <data name="InvalidRole" xml:space="preserve">
+  </data><data name="InvalidRole" xml:space="preserve">
     <value>సరైన ఖాతా రకాన్ని ఎంచుకోండి.</value>
-  </data>
-  <data name="InvalidCrop" xml:space="preserve">
+  </data><data name="InvalidCrop" xml:space="preserve">
     <value>దయచేసి సరైన పంటను ఎంచుకోండి.</value>
-  </data>
-  <data name="RegistrationFailed" xml:space="preserve">
+  </data><data name="RegistrationFailed" xml:space="preserve">
     <value>ఖాతాను సృష్టించలేకపోయాము. మళ్లీ ప్రయత్నించండి.</value>
-  </data>
-  <data name="RequiredField">
-    <value>ఈ వివరాన్ని తప్పనిసరిగా నమోదు చేయాలి.</value>
-  </data>
-  <data name="InvalidEmail">
-    <value>సరైన ఈమెయిల్ చిరునామాను నమోదు చేయండి.</value>
-  </data>
-  <data name="InvalidMobile">
-    <value>సరైన 10 అంకెల మొబైల్ నంబర్ నమోదు చేయండి.</value>
-  </data>
-  <data name="PasswordLength">
-    <value>పాస్‌వర్డ్ 8 నుంచి 100 అక్షరాల మధ్య ఉండాలి.</value>
-  </data>
-  <data name="PasswordMismatch">
-    <value>పాస్‌వర్డ్‌లు సరిపోలడం లేదు.</value>
-  </data>
-  <data name="InvalidLength">
-    <value>నమోదు చేసిన సమాచారం చాలా పొడవుగా ఉంది.</value>
-  </data>
-  <data name="InvalidRange">
-    <value>అనుమతించిన పరిధిలో విలువను నమోదు చేయండి.</value>
-  </data>
-</root>
+  </data><data name="RequiredField"><value>ఈ వివరాన్ని తప్పనిసరిగా నమోదు చేయాలి.</value></data><data name="InvalidEmail"><value>సరైన ఈమెయిల్ చిరునామాను నమోదు చేయండి.</value></data><data name="InvalidMobile"><value>సరైన 10 అంకెల మొబైల్ నంబర్ నమోదు చేయండి.</value></data><data name="PasswordLength"><value>పాస్‌వర్డ్ 8 నుంచి 100 అక్షరాల మధ్య ఉండాలి.</value></data><data name="PasswordMismatch"><value>పాస్‌వర్డ్‌లు సరిపోలడం లేదు.</value></data><data name="InvalidLength"><value>నమోదు చేసిన సమాచారం చాలా పొడవుగా ఉంది.</value></data><data name="InvalidRange"><value>అనుమతించిన పరిధిలో విలువను నమోదు చేయండి.</value></data><data name="RequestOrder"><value>ఆర్డర్ పంపండి</value></data><data name="MyOrders"><value>నా ఆర్డర్లు</value></data><data name="IncomingOrders"><value>వచ్చిన ఆర్డర్లు</value></data><data name="AvailableStock"><value>అందుబాటులో ఉన్న నిల్వ</value></data><data name="TotalAmount"><value>మొత్తం ధర</value></data><data name="OrderStatus"><value>ఆర్డర్ స్థితి</value></data><data name="Pending"><value>పెండింగ్</value></data><data name="Accepted"><value>ఆమోదించబడింది</value></data><data name="Rejected"><value>తిరస్కరించబడింది</value></data><data name="Cancelled"><value>రద్దు చేయబడింది</value></data><data name="Accept"><value>ఆమోదించండి</value></data><data name="Reject"><value>తిరస్కరించండి</value></data><data name="NoOrders"><value>ఇంకా ఆర్డర్లు లేవు.</value></data><data name="OrderSubmitted"><value>ఆర్డర్ విజయవంతంగా పంపబడింది.</value></data><data name="OrderAccepted"><value>ఆర్డర్ విజయవంతంగా ఆమోదించబడింది.</value></data><data name="OrderRejected"><value>ఆర్డర్ తిరస్కరించబడింది.</value></data><data name="OrderCancelled"><value>ఆర్డర్ రద్దు చేయబడింది.</value></data><data name="InsufficientStock"><value>కోరిన పరిమాణం అందుబాటులో లేదు.</value></data><data name="OrderConflict"><value>వివరాలు మారి ఉండవచ్చు. రిఫ్రెష్ చేసి మళ్లీ ప్రయత్నించండి.</value></data><data name="CropHasOrders"><value>ఈ పంటకు ఆర్డర్లు ఉన్నందున తొలగించలేరు.</value></data><data name="Unavailable"><value>అందుబాటులో లేదు</value></data><data name="OrderNotice"><value>ఇది ఆర్డర్ అభ్యర్థన మాత్రమే. ఆన్‌లైన్ చెల్లింపు తీసుకోబడదు.</value></data><data name="PriceChanged"><value>ధర మారింది. ఆర్డర్ పంపే ముందు కొత్త ధరను పరిశీలించండి.</value></data><data name="KgUnit"><value>కిలోలు</value></data></root>

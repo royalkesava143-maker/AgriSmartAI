@@ -1,4 +1,4 @@
-﻿using AgriSmartAI.Data;
+using AgriSmartAI.Data;
 using AgriSmartAI.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
@@ -66,6 +66,7 @@ namespace AgriSmartAI.Controllers
             var model = new CropEditViewModel
             {
                 Id = crop.Id,
+                Version = Convert.ToBase64String(crop.RowVersion),
                 CropName = crop.CropName,
                 Quantity = crop.Quantity,
                 Price = crop.Price,
@@ -108,12 +109,26 @@ namespace AgriSmartAI.Controllers
                 return View(model);
             }
 
+            if (model.Version != Convert.ToBase64String(crop.RowVersion))
+            {
+                TempData["OrderError"] = "OrderConflict";
+                return RedirectToAction(nameof(MyCrops));
+            }
+
             crop.CropName = model.CropName;
             crop.Quantity = model.Quantity;
             crop.Price = model.Price;
             crop.Location = model.Location;
 
-            await _context.SaveChangesAsync();
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                TempData["OrderError"] = "OrderConflict";
+                return RedirectToAction(nameof(MyCrops));
+            }
 
             TempData["CropUpdated"] = true;
 
@@ -166,9 +181,23 @@ namespace AgriSmartAI.Controllers
                 return NotFound();
             }
 
+            if (await _context.CropOrders.AnyAsync(o => o.CropId == id))
+            {
+                TempData["OrderError"] = "CropHasOrders";
+                return RedirectToAction(nameof(MyCrops));
+            }
+
             _context.Crops.Remove(crop);
 
-            await _context.SaveChangesAsync();
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateException)
+            {
+                TempData["OrderError"] = "OrderConflict";
+                return RedirectToAction(nameof(MyCrops));
+            }
 
             TempData["CropDeleted"] = true;
 

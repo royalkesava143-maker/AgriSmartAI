@@ -249,4 +249,76 @@
   <data name="InvalidRange">
     <value>માન્ય મર્યાદામાં મૂલ્ય દાખલ કરો.</value>
   </data>
+  <data name="RequestOrder">
+    <value>ઓર્ડર મોકલો</value>
+  </data>
+  <data name="MyOrders">
+    <value>મારા ઓર્ડર</value>
+  </data>
+  <data name="IncomingOrders">
+    <value>મળેલા ઓર્ડર</value>
+  </data>
+  <data name="AvailableStock">
+    <value>ઉપલબ્ધ જથ્થો</value>
+  </data>
+  <data name="TotalAmount">
+    <value>કુલ રકમ</value>
+  </data>
+  <data name="OrderStatus">
+    <value>ઓર્ડરની સ્થિતિ</value>
+  </data>
+  <data name="Pending">
+    <value>બાકી</value>
+  </data>
+  <data name="Accepted">
+    <value>સ્વીકારેલ</value>
+  </data>
+  <data name="Rejected">
+    <value>નકારેલ</value>
+  </data>
+  <data name="Cancelled">
+    <value>રદ કરેલ</value>
+  </data>
+  <data name="Accept">
+    <value>સ્વીકારો</value>
+  </data>
+  <data name="Reject">
+    <value>નકારો</value>
+  </data>
+  <data name="NoOrders">
+    <value>હજુ કોઈ ઓર્ડર નથી.</value>
+  </data>
+  <data name="OrderSubmitted">
+    <value>ઓર્ડરની વિનંતી સફળતાપૂર્વક મોકલાઈ.</value>
+  </data>
+  <data name="OrderAccepted">
+    <value>ઓર્ડર સફળતાપૂર્વક સ્વીકારાયો.</value>
+  </data>
+  <data name="OrderRejected">
+    <value>ઓર્ડર નકારવામાં આવ્યો.</value>
+  </data>
+  <data name="OrderCancelled">
+    <value>ઓર્ડર રદ કરવામાં આવ્યો.</value>
+  </data>
+  <data name="InsufficientStock">
+    <value>માગેલો જથ્થો ઉપલબ્ધ નથી.</value>
+  </data>
+  <data name="OrderConflict">
+    <value>માહિતી બદલાઈ હોઈ શકે છે. પેજ રિફ્રેશ કરીને ફરી પ્રયાસ કરો.</value>
+  </data>
+  <data name="CropHasOrders">
+    <value>આ પાકનો ઓર્ડર ઇતિહાસ હોવાથી તેને કાઢી શકાતો નથી.</value>
+  </data>
+  <data name="Unavailable">
+    <value>ઉપલબ્ધ નથી</value>
+  </data>
+  <data name="OrderNotice">
+    <value>આ માત્ર ઓર્ડરની વિનંતી છે. ઓનલાઇન ચુકવણી લેવામાં આવતી નથી.</value>
+  </data>
+  <data name="PriceChanged">
+    <value>ભાવ બદલાયો છે. મોકલતા પહેલાં નવો ભાવ તપાસો.</value>
+  </data>
+  <data name="KgUnit">
+    <value>કિલો</value>
+  </data>
 </root>
