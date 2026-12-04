@@ -1,4 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using AgriSmartAI.Models;
 using AgriSmartAI.Data;
@@ -9,9 +11,14 @@ namespace AgriSmartAI.Controllers
     {
         private readonly ApplicationDbContext _context;
 
-        public HomeController(ApplicationDbContext context)
+        private readonly UserManager<ApplicationUser> _userManager;
+
+        public HomeController(
+            ApplicationDbContext context,
+            UserManager<ApplicationUser> userManager)
         {
             _context = context;
+            _userManager = userManager;
         }
 
         public IActionResult Index()
@@ -20,17 +27,45 @@ namespace AgriSmartAI.Controllers
         }
 
         [HttpGet]
-        public IActionResult AddCrop()
+        [Authorize(Roles = "Farmer")]
+        public async Task<IActionResult> AddCrop()
         {
-            return View();
+            var farmer =
+                await _userManager.GetUserAsync(User);
+
+            if (farmer == null)
+            {
+                return Challenge();
+            }
+
+            var crop = new Crop
+            {
+                FarmerName = farmer.FullName
+            };
+
+            return View(crop);
         }
 
         [HttpPost]
+        [Authorize(Roles = "Farmer")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> AddCrop(
-            [Bind("FarmerName,CropName,Quantity,Price,Location")]
+            [Bind("CropName,Quantity,Price,Location")]
             Crop crop)
         {
+            var farmer =
+                await _userManager.GetUserAsync(User);
+
+            if (farmer == null)
+            {
+                return Challenge();
+            }
+
+            crop.FarmerId = farmer.Id;
+            crop.FarmerName = farmer.FullName;
+
+            ModelState.Remove(nameof(Crop.FarmerName));
+
             string[] allowedCrops =
             {
                 "Rice",
@@ -43,7 +78,7 @@ namespace AgriSmartAI.Controllers
             {
                 ModelState.AddModelError(
                     nameof(Crop.CropName),
-                    "Please select a valid crop.");
+                    HttpContext.RequestServices.GetRequiredService<Microsoft.Extensions.Localization.IStringLocalizer<AgriSmartAI.SharedResource>>()["InvalidCrop"].Value);
             }
 
             if (ModelState.IsValid)
@@ -54,7 +89,8 @@ namespace AgriSmartAI.Controllers
 
                 await _context.SaveChangesAsync();
 
-                TempData["SuccessMessage"] = "SuccessMessage";
+                TempData["SuccessMessage"] =
+                    "SuccessMessage";
 
                 return RedirectToAction("Buyer");
             }

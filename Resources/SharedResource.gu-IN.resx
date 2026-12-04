@@ -111,4 +111,142 @@
   <data name="PrivacyNotice">
     <value>આ એક ડેમો પ્લેટફોર્મ છે. સંવેદનશીલ વ્યક્તિગત માહિતી આપશો નહીં.</value>
   </data>
+  <data name="Login" xml:space="preserve">
+    <value>લૉગિન</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>નોંધણી</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>લૉગઆઉટ</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>પૂરું નામ</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>ઈમેલ સરનામું</value>
+  </data>
+  <data name="MobileNumber" xml:space="preserve">
+    <value>મોબાઇલ નંબર</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>પાસવર્ડ</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>પાસવર્ડની પુષ્ટિ કરો</value>
+  </data>
+  <data name="RegisterAs" xml:space="preserve">
+    <value>ખાતાનો પ્રકાર</value>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>ખાતું બનાવો</value>
+  </data>
+  <data name="WelcomeBack" xml:space="preserve">
+    <value>ફરી સ્વાગત છે</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>મને યાદ રાખો</value>
+  </data>
+  <data name="MyCrops" xml:space="preserve">
+    <value>મારા પાક</value>
+  </data>
+  <data name="EditCrop" xml:space="preserve">
+    <value>પાક સંપાદિત કરો</value>
+  </data>
+  <data name="DeleteCrop" xml:space="preserve">
+    <value>પાક કાઢી નાખો</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>સંપાદિત કરો</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>કાઢી નાખો</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>રદ કરો</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>ફેરફારો સાચવો</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>કાઢી નાખવાની પુષ્ટિ કરો</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>પ્રવેશ નકારવામાં આવ્યો</value>
+  </data>
+  <data name="BackToHome" xml:space="preserve">
+    <value>મુખ્ય પૃષ્ઠ પર પાછા જાઓ</value>
+  </data>
+  <data name="TotalListings" xml:space="preserve">
+    <value>કુલ સૂચિઓ</value>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>કુલ જથ્થો</value>
+  </data>
+  <data name="EstimatedListingValue" xml:space="preserve">
+    <value>અંદાજિત સૂચિ મૂલ્ય</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>ક્રિયાઓ</value>
+  </data>
+  <data name="CropUpdated" xml:space="preserve">
+    <value>પાક સફળતાપૂર્વક અપડેટ થયો.</value>
+  </data>
+  <data name="CropDeleted" xml:space="preserve">
+    <value>પાક સફળતાપૂર્વક કાઢી નાખ્યો.</value>
+  </data>
+  <data name="NoOwnCrops" xml:space="preserve">
+    <value>તમે હજુ સુધી કોઈ પાક ઉમેર્યો નથી.</value>
+  </data>
+  <data name="ManageCropListings" xml:space="preserve">
+    <value>તમારા પાકની સૂચિઓનું સંચાલન કરો</value>
+  </data>
+  <data name="PasswordInstructions" xml:space="preserve">
+    <value>ઓછામાં ઓછા 8 અક્ષરો, મોટા અને નાના અક્ષરો, અંક અને વિશેષ ચિહ્ન જરૂરી છે.</value>
+  </data>
+  <data name="AlreadyHaveAccount" xml:space="preserve">
+    <value>પહેલેથી ખાતું છે?</value>
+  </data>
+  <data name="DontHaveAccount" xml:space="preserve">
+    <value>ખાતું નથી?</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>શું તમે આ પાકની સૂચિ કાઢી નાખવા માંગો છો? આ ક્રિયા પાછી ફેરવી શકાશે નહીં.</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>તમને આ પૃષ્ઠની ઍક્સેસની પરવાનગી નથી.</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>ખોટું લૉગિન અથવા ખાતું અસ્થાયી રૂપે ઉપલબ્ધ નથી.</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>યોગ્ય ખાતાનો પ્રકાર પસંદ કરો.</value>
+  </data>
+  <data name="InvalidCrop" xml:space="preserve">
+    <value>યોગ્ય પાક પસંદ કરો.</value>
+  </data>
+  <data name="RegistrationFailed" xml:space="preserve">
+    <value>ખાતું બનાવી શકાયું નથી. ફરી પ્રયાસ કરો.</value>
+  </data>
+  <data name="RequiredField">
+    <value>આ માહિતી ભરવી ફરજિયાત છે.</value>
+  </data>
+  <data name="InvalidEmail">
+    <value>માન્ય ઈમેલ સરનામું દાખલ કરો.</value>
+  </data>
+  <data name="InvalidMobile">
+    <value>માન્ય 10 અંકનો મોબાઇલ નંબર દાખલ કરો.</value>
+  </data>
+  <data name="PasswordLength">
+    <value>પાસવર્ડ 8 થી 100 અક્ષરોનો હોવો જોઈએ.</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>પાસવર્ડ મેળ ખાતા નથી.</value>
+  </data>
+  <data name="InvalidLength">
+    <value>દાખલ કરેલું લખાણ ખૂબ લાંબું છે.</value>
+  </data>
+  <data name="InvalidRange">
+    <value>માન્ય મર્યાદામાં મૂલ્ય દાખલ કરો.</value>
+  </data>
 </root>

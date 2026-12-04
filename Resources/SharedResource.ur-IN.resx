@@ -111,4 +111,142 @@
   <data name="PrivacyNotice">
     <value>یہ ایک نمائشی پلیٹ فارم ہے۔ حساس ذاتی معلومات درج نہ کریں۔</value>
   </data>
+  <data name="Login" xml:space="preserve">
+    <value>لاگ ان</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>رجسٹریشن</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>لاگ آؤٹ</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>پورا نام</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>ای میل پتہ</value>
+  </data>
+  <data name="MobileNumber" xml:space="preserve">
+    <value>موبائل نمبر</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>پاس ورڈ</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>پاس ورڈ کی تصدیق کریں</value>
+  </data>
+  <data name="RegisterAs" xml:space="preserve">
+    <value>اکاؤنٹ کی قسم</value>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>اکاؤنٹ بنائیں</value>
+  </data>
+  <data name="WelcomeBack" xml:space="preserve">
+    <value>دوبارہ خوش آمدید</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>مجھے یاد رکھیں</value>
+  </data>
+  <data name="MyCrops" xml:space="preserve">
+    <value>میری فصلیں</value>
+  </data>
+  <data name="EditCrop" xml:space="preserve">
+    <value>فصل میں ترمیم کریں</value>
+  </data>
+  <data name="DeleteCrop" xml:space="preserve">
+    <value>فصل حذف کریں</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>ترمیم</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>حذف کریں</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>منسوخ کریں</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>تبدیلیاں محفوظ کریں</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>حذف کرنے کی تصدیق کریں</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>رسائی مسترد</value>
+  </data>
+  <data name="BackToHome" xml:space="preserve">
+    <value>مرکزی صفحے پر واپس جائیں</value>
+  </data>
+  <data name="TotalListings" xml:space="preserve">
+    <value>کل فہرستیں</value>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>کل مقدار</value>
+  </data>
+  <data name="EstimatedListingValue" xml:space="preserve">
+    <value>فہرست کی تخمینی قیمت</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>کارروائیاں</value>
+  </data>
+  <data name="CropUpdated" xml:space="preserve">
+    <value>فصل کامیابی سے اپ ڈیٹ ہوگئی۔</value>
+  </data>
+  <data name="CropDeleted" xml:space="preserve">
+    <value>فصل کامیابی سے حذف ہوگئی۔</value>
+  </data>
+  <data name="NoOwnCrops" xml:space="preserve">
+    <value>آپ نے ابھی تک کوئی فصل شامل نہیں کی۔</value>
+  </data>
+  <data name="ManageCropListings" xml:space="preserve">
+    <value>اپنی فصلوں کی فہرستوں کا انتظام کریں</value>
+  </data>
+  <data name="PasswordInstructions" xml:space="preserve">
+    <value>کم از کم 8 حروف، بڑے اور چھوٹے حروف، عدد اور خصوصی علامت ضروری ہے۔</value>
+  </data>
+  <data name="AlreadyHaveAccount" xml:space="preserve">
+    <value>پہلے سے اکاؤنٹ ہے؟</value>
+  </data>
+  <data name="DontHaveAccount" xml:space="preserve">
+    <value>اکاؤنٹ نہیں ہے؟</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>کیا آپ فصل کی یہ فہرست حذف کرنا چاہتے ہیں؟ یہ کارروائی واپس نہیں ہو سکتی۔</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>آپ کو اس صفحے تک رسائی کی اجازت نہیں ہے۔</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>غلط لاگ ان یا اکاؤنٹ عارضی طور پر دستیاب نہیں ہے۔</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>درست اکاؤنٹ کی قسم منتخب کریں۔</value>
+  </data>
+  <data name="InvalidCrop" xml:space="preserve">
+    <value>درست فصل منتخب کریں۔</value>
+  </data>
+  <data name="RegistrationFailed" xml:space="preserve">
+    <value>اکاؤنٹ نہیں بن سکا۔ دوبارہ کوشش کریں۔</value>
+  </data>
+  <data name="RequiredField">
+    <value>یہ معلومات درج کرنا ضروری ہے۔</value>
+  </data>
+  <data name="InvalidEmail">
+    <value>درست ای میل پتہ درج کریں۔</value>
+  </data>
+  <data name="InvalidMobile">
+    <value>درست 10 ہندسوں کا موبائل نمبر درج کریں۔</value>
+  </data>
+  <data name="PasswordLength">
+    <value>پاس ورڈ 8 سے 100 حروف پر مشتمل ہونا چاہیے۔</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>پاس ورڈ مماثل نہیں ہیں۔</value>
+  </data>
+  <data name="InvalidLength">
+    <value>درج کردہ متن بہت طویل ہے۔</value>
+  </data>
+  <data name="InvalidRange">
+    <value>مجاز حد کے اندر قدر درج کریں۔</value>
+  </data>
 </root>

@@ -111,4 +111,142 @@
   <data name="PrivacyNotice">
     <value>இது ஒரு மாதிரி தளம். முக்கியமான தனிப்பட்ட தகவல்களை உள்ளிட வேண்டாம்.</value>
   </data>
+  <data name="Login" xml:space="preserve">
+    <value>உள்நுழைவு</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>பதிவு</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>வெளியேறு</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>முழுப் பெயர்</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>மின்னஞ்சல் முகவரி</value>
+  </data>
+  <data name="MobileNumber" xml:space="preserve">
+    <value>மொபைல் எண்</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>கடவுச்சொல்</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>கடவுச்சொல்லை உறுதிப்படுத்தவும்</value>
+  </data>
+  <data name="RegisterAs" xml:space="preserve">
+    <value>கணக்கு வகை</value>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>கணக்கை உருவாக்கவும்</value>
+  </data>
+  <data name="WelcomeBack" xml:space="preserve">
+    <value>மீண்டும் வரவேற்கிறோம்</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>என்னை நினைவில் கொள்</value>
+  </data>
+  <data name="MyCrops" xml:space="preserve">
+    <value>எனது பயிர்கள்</value>
+  </data>
+  <data name="EditCrop" xml:space="preserve">
+    <value>பயிரைத் திருத்து</value>
+  </data>
+  <data name="DeleteCrop" xml:space="preserve">
+    <value>பயிரை நீக்கு</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>திருத்து</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>நீக்கு</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ரத்து செய்</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>மாற்றங்களைச் சேமி</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>நீக்கத்தை உறுதிசெய்</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>அணுகல் மறுக்கப்பட்டது</value>
+  </data>
+  <data name="BackToHome" xml:space="preserve">
+    <value>முகப்புக்குத் திரும்பு</value>
+  </data>
+  <data name="TotalListings" xml:space="preserve">
+    <value>மொத்தப் பதிவுகள்</value>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>மொத்த அளவு</value>
+  </data>
+  <data name="EstimatedListingValue" xml:space="preserve">
+    <value>மதிப்பிடப்பட்ட பட்டியல் மதிப்பு</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>செயல்கள்</value>
+  </data>
+  <data name="CropUpdated" xml:space="preserve">
+    <value>பயிர் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது.</value>
+  </data>
+  <data name="CropDeleted" xml:space="preserve">
+    <value>பயிர் வெற்றிகரமாக நீக்கப்பட்டது.</value>
+  </data>
+  <data name="NoOwnCrops" xml:space="preserve">
+    <value>நீங்கள் இன்னும் பயிர்களைச் சேர்க்கவில்லை.</value>
+  </data>
+  <data name="ManageCropListings" xml:space="preserve">
+    <value>உங்கள் பயிர் பதிவுகளை நிர்வகிக்கவும்</value>
+  </data>
+  <data name="PasswordInstructions" xml:space="preserve">
+    <value>குறைந்தது 8 எழுத்துகள், பெரிய எழுத்து, சிறிய எழுத்து, எண் மற்றும் சிறப்புக் குறியீடு தேவை.</value>
+  </data>
+  <data name="AlreadyHaveAccount" xml:space="preserve">
+    <value>ஏற்கனவே கணக்கு உள்ளதா?</value>
+  </data>
+  <data name="DontHaveAccount" xml:space="preserve">
+    <value>கணக்கு இல்லையா?</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>இந்தப் பயிர் பதிவை நீக்க விரும்புகிறீர்களா? இதை மீட்டெடுக்க முடியாது.</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>இந்தப் பக்கத்தை அணுக உங்களுக்கு அனுமதி இல்லை.</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>தவறான உள்நுழைவு அல்லது கணக்கு தற்காலிகமாக கிடைக்கவில்லை.</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>சரியான கணக்கு வகையைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="InvalidCrop" xml:space="preserve">
+    <value>சரியான பயிரைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="RegistrationFailed" xml:space="preserve">
+    <value>கணக்கை உருவாக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="RequiredField">
+    <value>இந்த விவரத்தை நிரப்புவது கட்டாயம்.</value>
+  </data>
+  <data name="InvalidEmail">
+    <value>சரியான மின்னஞ்சல் முகவரியை உள்ளிடவும்.</value>
+  </data>
+  <data name="InvalidMobile">
+    <value>சரியான 10 இலக்க மொபைல் எண்ணை உள்ளிடவும்.</value>
+  </data>
+  <data name="PasswordLength">
+    <value>கடவுச்சொல் 8 முதல் 100 எழுத்துகள் வரை இருக்க வேண்டும்.</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>கடவுச்சொற்கள் பொருந்தவில்லை.</value>
+  </data>
+  <data name="InvalidLength">
+    <value>உள்ளிட்ட உரை மிகவும் நீளமாக உள்ளது.</value>
+  </data>
+  <data name="InvalidRange">
+    <value>அனுமதிக்கப்பட்ட வரம்பில் மதிப்பை உள்ளிடவும்.</value>
+  </data>
 </root>

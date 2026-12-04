@@ -1,4 +1,6 @@
-﻿@using Microsoft.Extensions.Localization
+﻿@using Microsoft.AspNetCore.Identity
+@inject UserManager<AgriSmartAI.Models.ApplicationUser> UserManager
+@using Microsoft.Extensions.Localization
 @using System.Globalization
 @inject IStringLocalizer<AgriSmartAI.SharedResource> Localizer
 
@@ -77,6 +79,71 @@
 
                 </select>
             </form>
+            <div class="d-flex flex-wrap align-items-center gap-2">
+
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    var currentUser = await UserManager.GetUserAsync(User);
+
+                    <span class="text-success fw-bold">
+                        @(currentUser?.FullName ?? User.Identity.Name)
+                    </span>
+
+                    @if (User.IsInRole("Farmer"))
+                    {
+                        <span class="badge bg-success">
+                            @T["Farmer"]
+                        </span>
+
+                        <a asp-controller="Farmer"
+                           asp-action="MyCrops"
+                           class="btn btn-outline-success btn-sm">
+
+                            @T["MyCrops"]
+
+                        </a>
+                    }
+                    else if (User.IsInRole("Buyer"))
+                    {
+                        <span class="badge bg-primary">
+                            @T["Buyer"]
+                        </span>
+                    }
+
+                    <form asp-controller="Account"
+                          asp-action="Logout"
+                          method="post"
+                          class="d-inline">
+
+                        <button type="submit"
+                                class="btn btn-outline-danger btn-sm">
+
+                            @T["Logout"]
+
+                        </button>
+
+                    </form>
+                }
+                else
+                {
+                    <a asp-controller="Account"
+                       asp-action="Login"
+                       class="btn btn-outline-success btn-sm">
+
+                        @T["Login"]
+
+                    </a>
+
+                    <a asp-controller="Account"
+                       asp-action="Register"
+                       class="btn btn-success btn-sm">
+
+                        @T["Register"]
+
+                    </a>
+                }
+
+            </div>
         </nav>
     </header>
     <div class="container">

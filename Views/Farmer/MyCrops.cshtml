@@ -1,0 +1,166 @@
+﻿@model IEnumerable<AgriSmartAI.Models.Crop>
+
+@{
+    ViewData["Title"] = T["MyCrops"].Value;
+}
+
+<div class="container py-4">
+
+    <div class="d-flex flex-wrap justify-content-between
+        align-items-center mb-4 gap-2">
+
+        <div>
+            <h2 class="text-success fw-bold">
+                @T["MyCrops"]
+            </h2>
+
+            <p class="text-muted mb-0">
+                @T["ManageCropListings"]
+            </p>
+        </div>
+
+        <a asp-controller="Home"
+           asp-action="AddCrop"
+           class="btn btn-success">
+
+            + @T["AddCrop"]
+
+        </a>
+
+    </div>
+
+    @if (TempData["CropUpdated"] != null)
+    {
+        <div class="alert alert-success">
+            @T["CropUpdated"]
+        </div>
+    }
+
+    @if (TempData["CropDeleted"] != null)
+    {
+        <div class="alert alert-success">
+            @T["CropDeleted"]
+        </div>
+    }
+
+    <div class="row g-3 mb-4">
+
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 p-4">
+
+                <p class="text-muted">
+                    @T["TotalListings"]
+                </p>
+
+                <h2 class="text-success">
+                    @Model.Count()
+                </h2>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 p-4">
+
+                <p class="text-muted">
+                    @T["TotalQuantity"]
+                </p>
+
+                <h2 class="text-success">
+                    @Model.Sum(c => (long)c.Quantity) KG
+                </h2>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 p-4">
+
+                <p class="text-muted">
+                    @T["EstimatedListingValue"]
+                </p>
+
+                <h2 class="text-success">
+                    ₹@Model.Sum(c => c.Quantity * c.Price).ToString("N2")
+                </h2>
+
+            </div>
+        </div>
+
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+
+            @T["NoOwnCrops"]
+
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+
+            <table class="table table-hover align-middle">
+
+                <thead class="table-success">
+
+                    <tr>
+                        <th>@T["CropName"]</th>
+                        <th>@T["Quantity"] (KG)</th>+
+                        <th>@T["Price"] / KG</th>
+                        <th>@T["Location"]</th>
+                        <th>@T["Actions"]</th>
+                    </tr>
+
+                </thead>
+                Edit
+                <tbody>
+
+                    @foreach (var crop in Model)
+                    {
+                        <tr>
+
+                            <td>@T[crop.CropName]</td>
+
+                            <td>@crop.Quantity</td>
+
+                            <td>
+                                ₹@crop.Price.ToString("N2")
+                            </td>
+
+                            <td>@crop.Location</td>
+
+                            <td>
+
+                                <a asp-controller="Farmer"
+                                   asp-action="Edit"
+                                   asp-route-id="@crop.Id"
+                                   class="btn btn-outline-primary btn-sm">
+
+                                    @T["Edit"]
+
+                                </a>
+
+                                <a asp-controller="Farmer"
+                                   asp-action="Delete"
+                                   asp-route-id="@crop.Id"
+                                   class="btn btn-outline-danger btn-sm">
+
+                                    @T["Delete"]
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+    }
+
+</div>

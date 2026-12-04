@@ -1,0 +1,162 @@
+@model AgriSmartAI.Models.RegisterViewModel
+
+@{
+    ViewData["Title"] = T["Register"].Value;
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-7 col-lg-5">
+
+            <div class="card shadow border-0 rounded-4">
+                <div class="card-body p-4 p-md-5">
+
+                    <h2 class="text-success text-center fw-bold">
+                        AgriSmartAI
+                    </h2>
+
+                    <h4 class="text-center mb-4">
+                        @T["CreateAccount"]
+                    </h4>
+
+                    <form asp-controller="Account"
+                          asp-action="Register"
+                          method="post">
+
+                        <div asp-validation-summary="All"
+                             class="text-danger mb-3">
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="FullName" class="form-label">
+                                @T["FullName"]
+                            </label>
+
+                            <input asp-for="FullName"
+                                   class="form-control"
+                                   autocomplete="name" />
+
+                            <span asp-validation-for="FullName"
+                                  class="text-danger">
+                            </span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label">
+                                @T["EmailAddress"]
+                            </label>
+
+                            <input asp-for="Email"
+                                   class="form-control"
+                                   autocomplete="email" />
+
+                            <span asp-validation-for="Email"
+                                  class="text-danger">
+                            </span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="PhoneNumber" class="form-label">
+                                @T["MobileNumber"]
+                            </label>
+
+                            <input asp-for="PhoneNumber"
+                                   type="tel"
+                                   maxlength="10"
+                                   autocomplete="tel"
+                                   class="form-control" />
+
+                            <span asp-validation-for="PhoneNumber"
+                                  class="text-danger">
+                            </span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Password" class="form-label">
+                                @T["Password"]
+                            </label>
+
+                            <input asp-for="Password"
+                                   autocomplete="new-password"
+                                   class="form-control" />
+
+                            <small class="text-muted">
+                                @T["PasswordInstructions"]
+                            </small>
+
+                            <span asp-validation-for="Password"
+                                  class="text-danger">
+                            </span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="ConfirmPassword" class="form-label">
+                                @T["ConfirmPassword"]
+                            </label>
+
+                            <input asp-for="ConfirmPassword"
+                                   autocomplete="new-password"
+                                   class="form-control" />
+
+                            <span asp-validation-for="ConfirmPassword"
+                                  class="text-danger">
+                            </span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Role" class="form-label">
+                                @T["RegisterAs"]
+                            </label>
+
+                            <select asp-for="Role" class="form-select">
+
+                                <option value="">
+                                    @T["RegisterAs"]
+                                </option>
+
+                                <option value="Farmer">
+                                    @T["Farmer"]
+                                </option>
+
+                                <option value="Buyer">
+                                    @T["Buyer"]
+                                </option>
+
+                            </select>
+
+                            <span asp-validation-for="Role"
+                                  class="text-danger">
+                            </span>
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-success w-100 py-2">
+
+                            @T["CreateAccount"]
+
+                        </button>
+
+                    </form>
+
+                    <p class="text-center mt-4 mb-0">
+                        @T["AlreadyHaveAccount"]
+
+                        <a asp-controller="Account"
+                           asp-action="Login"
+                           class="text-success fw-bold">
+
+                            @T["Login"]
+
+                        </a>
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

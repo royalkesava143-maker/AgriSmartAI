@@ -1,9 +1,11 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 using AgriSmartAI.Models;
 
 namespace AgriSmartAI.Data
 {
-    public class ApplicationDbContext : DbContext
+    public class ApplicationDbContext
+        : IdentityDbContext<ApplicationUser>
     {
         public ApplicationDbContext(
             DbContextOptions<ApplicationDbContext> options)
@@ -21,6 +23,12 @@ namespace AgriSmartAI.Data
             modelBuilder.Entity<Crop>()
                 .Property(c => c.Price)
                 .HasPrecision(18, 2);
+
+            modelBuilder.Entity<Crop>()
+                .HasOne(c => c.Farmer)
+                .WithMany()
+                .HasForeignKey(c => c.FarmerId)
+                .OnDelete(DeleteBehavior.Restrict);
         }
     }
 }

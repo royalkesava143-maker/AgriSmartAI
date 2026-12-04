@@ -111,4 +111,142 @@
   <data name="PrivacyNotice">
     <value>ఇది ఒక నమూనా వేదిక. సున్నితమైన వ్యక్తిగత సమాచారాన్ని నమోదు చేయవద్దు.</value>
   </data>
+  <data name="Login" xml:space="preserve">
+    <value>లాగిన్</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>నమోదు</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>లాగౌట్</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>పూర్తి పేరు</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>ఈమెయిల్ చిరునామా</value>
+  </data>
+  <data name="MobileNumber" xml:space="preserve">
+    <value>మొబైల్ నంబర్</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>పాస్‌వర్డ్</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>పాస్‌వర్డ్ నిర్ధారించండి</value>
+  </data>
+  <data name="RegisterAs" xml:space="preserve">
+    <value>ఖాతా రకం</value>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>ఖాతా సృష్టించండి</value>
+  </data>
+  <data name="WelcomeBack" xml:space="preserve">
+    <value>మళ్లీ స్వాగతం</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>నన్ను గుర్తుంచుకోండి</value>
+  </data>
+  <data name="MyCrops" xml:space="preserve">
+    <value>నా పంటలు</value>
+  </data>
+  <data name="EditCrop" xml:space="preserve">
+    <value>పంట వివరాలు మార్చండి</value>
+  </data>
+  <data name="DeleteCrop" xml:space="preserve">
+    <value>పంటను తొలగించండి</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>మార్చండి</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>తొలగించండి</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>రద్దు</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>మార్పులు సేవ్ చేయండి</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>తొలగింపును నిర్ధారించండి</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>ప్రవేశం నిరాకరించబడింది</value>
+  </data>
+  <data name="BackToHome" xml:space="preserve">
+    <value>హోమ్‌కు తిరిగి వెళ్లండి</value>
+  </data>
+  <data name="TotalListings" xml:space="preserve">
+    <value>మొత్తం పంట నమోదులు</value>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>మొత్తం పరిమాణం</value>
+  </data>
+  <data name="EstimatedListingValue" xml:space="preserve">
+    <value>అంచనా పంటల విలువ</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>చర్యలు</value>
+  </data>
+  <data name="CropUpdated" xml:space="preserve">
+    <value>పంట వివరాలు విజయవంతంగా మార్చబడ్డాయి.</value>
+  </data>
+  <data name="CropDeleted" xml:space="preserve">
+    <value>పంట విజయవంతంగా తొలగించబడింది.</value>
+  </data>
+  <data name="NoOwnCrops" xml:space="preserve">
+    <value>మీరు ఇంకా పంటలను జోడించలేదు.</value>
+  </data>
+  <data name="ManageCropListings" xml:space="preserve">
+    <value>మీ పంట నమోదులను నిర్వహించండి</value>
+  </data>
+  <data name="PasswordInstructions" xml:space="preserve">
+    <value>కనీసం 8 అక్షరాలు, పెద్ద అక్షరం, చిన్న అక్షరం, సంఖ్య మరియు ప్రత్యేక గుర్తు ఉండాలి.</value>
+  </data>
+  <data name="AlreadyHaveAccount" xml:space="preserve">
+    <value>ఇప్పటికే ఖాతా ఉందా?</value>
+  </data>
+  <data name="DontHaveAccount" xml:space="preserve">
+    <value>ఖాతా లేదా?</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>మీరు ఈ పంట నమోదును తొలగించాలనుకుంటున్నారా? ఈ చర్యను తిరిగి మార్చలేరు.</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>ఈ పేజీని చూడటానికి మీకు అనుమతి లేదు.</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>లాగిన్ వివరాలు తప్పుగా ఉన్నాయి లేదా ఖాతా తాత్కాలికంగా అందుబాటులో లేదు.</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>సరైన ఖాతా రకాన్ని ఎంచుకోండి.</value>
+  </data>
+  <data name="InvalidCrop" xml:space="preserve">
+    <value>దయచేసి సరైన పంటను ఎంచుకోండి.</value>
+  </data>
+  <data name="RegistrationFailed" xml:space="preserve">
+    <value>ఖాతాను సృష్టించలేకపోయాము. మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="RequiredField">
+    <value>ఈ వివరాన్ని తప్పనిసరిగా నమోదు చేయాలి.</value>
+  </data>
+  <data name="InvalidEmail">
+    <value>సరైన ఈమెయిల్ చిరునామాను నమోదు చేయండి.</value>
+  </data>
+  <data name="InvalidMobile">
+    <value>సరైన 10 అంకెల మొబైల్ నంబర్ నమోదు చేయండి.</value>
+  </data>
+  <data name="PasswordLength">
+    <value>పాస్‌వర్డ్ 8 నుంచి 100 అక్షరాల మధ్య ఉండాలి.</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>పాస్‌వర్డ్‌లు సరిపోలడం లేదు.</value>
+  </data>
+  <data name="InvalidLength">
+    <value>నమోదు చేసిన సమాచారం చాలా పొడవుగా ఉంది.</value>
+  </data>
+  <data name="InvalidRange">
+    <value>అనుమతించిన పరిధిలో విలువను నమోదు చేయండి.</value>
+  </data>
 </root>

@@ -1,0 +1,93 @@
+@model AgriSmartAI.Models.Crop
+
+@{
+    ViewData["Title"] = T["DeleteCrop"].Value;
+}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-7 col-lg-6">
+
+            <div class="card shadow border-0 rounded-4">
+
+                <div class="card-body p-4">
+
+                    <h2 class="text-danger fw-bold">
+                        @T["DeleteCrop"]
+                    </h2>
+
+                    <div class="alert alert-warning mt-3">
+
+                        @T["DeleteWarning"]
+
+                    </div>
+
+                    <dl class="row">
+
+                        <dt class="col-5">
+                            @T["CropName"]
+                        </dt>
+
+                        <dd class="col-7">
+                            @T[Model.CropName]
+                        </dd>
+
+                        <dt class="col-5">
+                            @T["Quantity"]
+                        </dt>
+
+                        <dd class="col-7">
+                            @Model.Quantity KG
+                        </dd>
+
+                        <dt class="col-5">
+                            @T["Price"]
+                        </dt>
+
+                        <dd class="col-7">
+                            ₹@Model.Price / KG
+                        </dd>
+
+                        <dt class="col-5">
+                            @T["Location"]
+                        </dt>
+
+                        <dd class="col-7">
+                            @Model.Location
+                        </dd>
+
+                    </dl>
+
+                    <form asp-controller="Farmer"
+                          asp-action="Delete"
+                          asp-route-id="@Model.Id"
+                          method="post">
+
+                        <button type="submit"
+                                class="btn btn-danger">
+
+                            @T["ConfirmDelete"]
+
+                        </button>
+
+                        <a asp-controller="Farmer"
+                           asp-action="MyCrops"
+                           class="btn btn-outline-secondary">
+
+                            @T["Cancel"]
+
+                        </a>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

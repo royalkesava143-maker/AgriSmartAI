@@ -111,4 +111,142 @@
   <data name="PrivacyNotice">
     <value>ਇਹ ਇੱਕ ਡੈਮੋ ਪਲੇਟਫਾਰਮ ਹੈ। ਸੰਵੇਦਨਸ਼ੀਲ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਨਾ ਦਿਓ।</value>
   </data>
+  <data name="Login" xml:space="preserve">
+    <value>ਲੌਗਇਨ</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>ਰਜਿਸਟ੍ਰੇਸ਼ਨ</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>ਲੌਗਆਉਟ</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>ਪੂਰਾ ਨਾਮ</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>ਈਮੇਲ ਪਤਾ</value>
+  </data>
+  <data name="MobileNumber" xml:space="preserve">
+    <value>ਮੋਬਾਈਲ ਨੰਬਰ</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>ਪਾਸਵਰਡ</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>ਪਾਸਵਰਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ</value>
+  </data>
+  <data name="RegisterAs" xml:space="preserve">
+    <value>ਖਾਤੇ ਦੀ ਕਿਸਮ</value>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>ਖਾਤਾ ਬਣਾਓ</value>
+  </data>
+  <data name="WelcomeBack" xml:space="preserve">
+    <value>ਮੁੜ ਜੀ ਆਇਆਂ ਨੂੰ</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>ਮੈਨੂੰ ਯਾਦ ਰੱਖੋ</value>
+  </data>
+  <data name="MyCrops" xml:space="preserve">
+    <value>ਮੇਰੀਆਂ ਫਸਲਾਂ</value>
+  </data>
+  <data name="EditCrop" xml:space="preserve">
+    <value>ਫਸਲ ਸੋਧੋ</value>
+  </data>
+  <data name="DeleteCrop" xml:space="preserve">
+    <value>ਫਸਲ ਹਟਾਓ</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>ਸੋਧੋ</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>ਹਟਾਓ</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ਰੱਦ ਕਰੋ</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>ਬਦਲਾਅ ਸੰਭਾਲੋ</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>ਹਟਾਉਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>ਪਹੁੰਚ ਅਸਵੀਕਾਰ</value>
+  </data>
+  <data name="BackToHome" xml:space="preserve">
+    <value>ਮੁੱਖ ਪੰਨੇ ਤੇ ਵਾਪਸ ਜਾਓ</value>
+  </data>
+  <data name="TotalListings" xml:space="preserve">
+    <value>ਕੁੱਲ ਸੂਚੀਆਂ</value>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>ਕੁੱਲ ਮਾਤਰਾ</value>
+  </data>
+  <data name="EstimatedListingValue" xml:space="preserve">
+    <value>ਅਨੁਮਾਨਿਤ ਸੂਚੀ ਮੁੱਲ</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>ਕਾਰਵਾਈਆਂ</value>
+  </data>
+  <data name="CropUpdated" xml:space="preserve">
+    <value>ਫਸਲ ਸਫਲਤਾਪੂਰਵਕ ਅੱਪਡੇਟ ਹੋਈ।</value>
+  </data>
+  <data name="CropDeleted" xml:space="preserve">
+    <value>ਫਸਲ ਸਫਲਤਾਪੂਰਵਕ ਹਟਾਈ ਗਈ।</value>
+  </data>
+  <data name="NoOwnCrops" xml:space="preserve">
+    <value>ਤੁਸੀਂ ਅਜੇ ਕੋਈ ਫਸਲ ਨਹੀਂ ਜੋੜੀ।</value>
+  </data>
+  <data name="ManageCropListings" xml:space="preserve">
+    <value>ਆਪਣੀਆਂ ਫਸਲਾਂ ਦੀਆਂ ਸੂਚੀਆਂ ਦਾ ਪ੍ਰਬੰਧ ਕਰੋ</value>
+  </data>
+  <data name="PasswordInstructions" xml:space="preserve">
+    <value>ਘੱਟੋ-ਘੱਟ 8 ਅੱਖਰ, ਵੱਡਾ ਅੱਖਰ, ਛੋਟਾ ਅੱਖਰ, ਅੰਕ ਅਤੇ ਵਿਸ਼ੇਸ਼ ਚਿੰਨ੍ਹ ਲੋੜੀਂਦੇ ਹਨ।</value>
+  </data>
+  <data name="AlreadyHaveAccount" xml:space="preserve">
+    <value>ਪਹਿਲਾਂ ਹੀ ਖਾਤਾ ਹੈ?</value>
+  </data>
+  <data name="DontHaveAccount" xml:space="preserve">
+    <value>ਖਾਤਾ ਨਹੀਂ ਹੈ?</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>ਕੀ ਤੁਸੀਂ ਇਹ ਫਸਲ ਸੂਚੀ ਹਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ? ਇਹ ਕਾਰਵਾਈ ਵਾਪਸ ਨਹੀਂ ਹੋ ਸਕਦੀ।</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>ਤੁਹਾਨੂੰ ਇਸ ਪੰਨੇ ਤੱਕ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>ਗਲਤ ਲੌਗਇਨ ਜਾਂ ਖਾਤਾ ਅਸਥਾਈ ਤੌਰ ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>ਸਹੀ ਖਾਤੇ ਦੀ ਕਿਸਮ ਚੁਣੋ।</value>
+  </data>
+  <data name="InvalidCrop" xml:space="preserve">
+    <value>ਸਹੀ ਫਸਲ ਚੁਣੋ।</value>
+  </data>
+  <data name="RegistrationFailed" xml:space="preserve">
+    <value>ਖਾਤਾ ਨਹੀਂ ਬਣ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</value>
+  </data>
+  <data name="RequiredField">
+    <value>ਇਹ ਜਾਣਕਾਰੀ ਭਰਨੀ ਲਾਜ਼ਮੀ ਹੈ।</value>
+  </data>
+  <data name="InvalidEmail">
+    <value>ਸਹੀ ਈਮੇਲ ਪਤਾ ਦਰਜ ਕਰੋ।</value>
+  </data>
+  <data name="InvalidMobile">
+    <value>ਸਹੀ 10 ਅੰਕਾਂ ਦਾ ਮੋਬਾਈਲ ਨੰਬਰ ਦਰਜ ਕਰੋ।</value>
+  </data>
+  <data name="PasswordLength">
+    <value>ਪਾਸਵਰਡ 8 ਤੋਂ 100 ਅੱਖਰਾਂ ਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>ਪਾਸਵਰਡ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ।</value>
+  </data>
+  <data name="InvalidLength">
+    <value>ਦਰਜ ਕੀਤਾ ਟੈਕਸਟ ਬਹੁਤ ਲੰਮਾ ਹੈ।</value>
+  </data>
+  <data name="InvalidRange">
+    <value>ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਸੀਮਾ ਵਿੱਚ ਮੁੱਲ ਦਰਜ ਕਰੋ।</value>
+  </data>
 </root>

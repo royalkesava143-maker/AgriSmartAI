@@ -111,4 +111,142 @@
   <data name="PrivacyNotice">
     <value>এটি একটি প্রদর্শনী প্ল্যাটফর্ম। সংবেদনশীল ব্যক্তিগত তথ্য দেবেন না।</value>
   </data>
+  <data name="Login" xml:space="preserve">
+    <value>লগইন</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>নিবন্ধন</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>লগআউট</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>পুরো নাম</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>ইমেইল ঠিকানা</value>
+  </data>
+  <data name="MobileNumber" xml:space="preserve">
+    <value>মোবাইল নম্বর</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>পাসওয়ার্ড</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>পাসওয়ার্ড নিশ্চিত করুন</value>
+  </data>
+  <data name="RegisterAs" xml:space="preserve">
+    <value>অ্যাকাউন্টের ধরন</value>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>অ্যাকাউন্ট তৈরি করুন</value>
+  </data>
+  <data name="WelcomeBack" xml:space="preserve">
+    <value>আবার স্বাগতম</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>আমাকে মনে রাখুন</value>
+  </data>
+  <data name="MyCrops" xml:space="preserve">
+    <value>আমার ফসল</value>
+  </data>
+  <data name="EditCrop" xml:space="preserve">
+    <value>ফসল সম্পাদনা করুন</value>
+  </data>
+  <data name="DeleteCrop" xml:space="preserve">
+    <value>ফসল মুছুন</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>সম্পাদনা</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>মুছুন</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>বাতিল</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>পরিবর্তন সংরক্ষণ করুন</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>মুছে ফেলা নিশ্চিত করুন</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>প্রবেশাধিকার প্রত্যাখ্যাত</value>
+  </data>
+  <data name="BackToHome" xml:space="preserve">
+    <value>হোমে ফিরে যান</value>
+  </data>
+  <data name="TotalListings" xml:space="preserve">
+    <value>মোট তালিকা</value>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>মোট পরিমাণ</value>
+  </data>
+  <data name="EstimatedListingValue" xml:space="preserve">
+    <value>আনুমানিক তালিকা মূল্য</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>কার্যক্রম</value>
+  </data>
+  <data name="CropUpdated" xml:space="preserve">
+    <value>ফসল সফলভাবে আপডেট হয়েছে।</value>
+  </data>
+  <data name="CropDeleted" xml:space="preserve">
+    <value>ফসল সফলভাবে মুছে ফেলা হয়েছে।</value>
+  </data>
+  <data name="NoOwnCrops" xml:space="preserve">
+    <value>আপনি এখনও কোনো ফসল যোগ করেননি।</value>
+  </data>
+  <data name="ManageCropListings" xml:space="preserve">
+    <value>আপনার ফসলের তালিকা পরিচালনা করুন</value>
+  </data>
+  <data name="PasswordInstructions" xml:space="preserve">
+    <value>কমপক্ষে ৮টি অক্ষর, বড় হাতের অক্ষর, ছোট হাতের অক্ষর, সংখ্যা ও বিশেষ চিহ্ন প্রয়োজন।</value>
+  </data>
+  <data name="AlreadyHaveAccount" xml:space="preserve">
+    <value>ইতিমধ্যে অ্যাকাউন্ট আছে?</value>
+  </data>
+  <data name="DontHaveAccount" xml:space="preserve">
+    <value>অ্যাকাউন্ট নেই?</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>এই ফসলের তালিকা মুছতে চান? এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>এই পৃষ্ঠায় প্রবেশের অনুমতি নেই।</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>ভুল লগইন অথবা অ্যাকাউন্ট সাময়িকভাবে অনুপলব্ধ।</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>সঠিক অ্যাকাউন্টের ধরন নির্বাচন করুন।</value>
+  </data>
+  <data name="InvalidCrop" xml:space="preserve">
+    <value>সঠিক ফসল নির্বাচন করুন।</value>
+  </data>
+  <data name="RegistrationFailed" xml:space="preserve">
+    <value>অ্যাকাউন্ট তৈরি করা যায়নি। আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="RequiredField">
+    <value>এই তথ্য পূরণ করা বাধ্যতামূলক।</value>
+  </data>
+  <data name="InvalidEmail">
+    <value>সঠিক ইমেইল ঠিকানা লিখুন।</value>
+  </data>
+  <data name="InvalidMobile">
+    <value>সঠিক ১০ সংখ্যার মোবাইল নম্বর লিখুন।</value>
+  </data>
+  <data name="PasswordLength">
+    <value>পাসওয়ার্ড ৮ থেকে ১০০ অক্ষরের হতে হবে।</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>পাসওয়ার্ড মিলছে না।</value>
+  </data>
+  <data name="InvalidLength">
+    <value>লেখাটি অত্যন্ত দীর্ঘ।</value>
+  </data>
+  <data name="InvalidRange">
+    <value>অনুমোদিত সীমার মধ্যে মান লিখুন।</value>
+  </data>
 </root>

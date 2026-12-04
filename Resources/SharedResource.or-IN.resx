@@ -111,4 +111,142 @@
   <data name="PrivacyNotice">
     <value>ଏହା ଏକ ନମୁନା ପ୍ଲାଟଫର୍ମ। ସମ୍ବେଦନଶୀଳ ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଦିଅନ୍ତୁ ନାହିଁ।</value>
   </data>
+  <data name="Login" xml:space="preserve">
+    <value>ଲଗଇନ୍</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>ପଞ୍ଜୀକରଣ</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>ଲଗଆଉଟ୍</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>ପୂର୍ଣ୍ଣ ନାମ</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>ଇମେଲ୍ ଠିକଣା</value>
+  </data>
+  <data name="MobileNumber" xml:space="preserve">
+    <value>ମୋବାଇଲ୍ ନମ୍ବର</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>ପାସୱାର୍ଡ</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>ପାସୱାର୍ଡ ନିଶ୍ଚିତ କରନ୍ତୁ</value>
+  </data>
+  <data name="RegisterAs" xml:space="preserve">
+    <value>ଖାତା ପ୍ରକାର</value>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>ଖାତା ସୃଷ୍ଟି କରନ୍ତୁ</value>
+  </data>
+  <data name="WelcomeBack" xml:space="preserve">
+    <value>ପୁନର୍ବାର ସ୍ୱାଗତ</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>ମୋତେ ମନେ ରଖନ୍ତୁ</value>
+  </data>
+  <data name="MyCrops" xml:space="preserve">
+    <value>ମୋର ଫସଲ</value>
+  </data>
+  <data name="EditCrop" xml:space="preserve">
+    <value>ଫସଲ ସମ୍ପାଦନ କରନ୍ତୁ</value>
+  </data>
+  <data name="DeleteCrop" xml:space="preserve">
+    <value>ଫସଲ ବିଲୋପ କରନ୍ତୁ</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>ସମ୍ପାଦନ</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>ବିଲୋପ</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ବାତିଲ୍</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>ପରିବର୍ତ୍ତନ ସଞ୍ଚୟ କରନ୍ତୁ</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>ବିଲୋପ ନିଶ୍ଚିତ କରନ୍ତୁ</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>ପ୍ରବେଶ ନିଷେଧ</value>
+  </data>
+  <data name="BackToHome" xml:space="preserve">
+    <value>ମୁଖ୍ୟ ପୃଷ୍ଠାକୁ ଫେରନ୍ତୁ</value>
+  </data>
+  <data name="TotalListings" xml:space="preserve">
+    <value>ମୋଟ ତାଲିକା</value>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>ମୋଟ ପରିମାଣ</value>
+  </data>
+  <data name="EstimatedListingValue" xml:space="preserve">
+    <value>ଆନୁମାନିକ ତାଲିକା ମୂଲ୍ୟ</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>କାର୍ଯ୍ୟ</value>
+  </data>
+  <data name="CropUpdated" xml:space="preserve">
+    <value>ଫସଲ ସଫଳତାର ସହ ଅଦ୍ୟତନ ହୋଇଛି।</value>
+  </data>
+  <data name="CropDeleted" xml:space="preserve">
+    <value>ଫସଲ ସଫଳତାର ସହ ବିଲୋପ ହୋଇଛି।</value>
+  </data>
+  <data name="NoOwnCrops" xml:space="preserve">
+    <value>ଆପଣ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଫସଲ ଯୋଡ଼ି ନାହାନ୍ତି।</value>
+  </data>
+  <data name="ManageCropListings" xml:space="preserve">
+    <value>ଆପଣଙ୍କ ଫସଲ ତାଲିକା ପରିଚାଳନା କରନ୍ତୁ</value>
+  </data>
+  <data name="PasswordInstructions" xml:space="preserve">
+    <value>ଅତି କମରେ 8 ଅକ୍ଷର, ବଡ଼ ଅକ୍ଷର, ଛୋଟ ଅକ୍ଷର, ସଂଖ୍ୟା ଏବଂ ବିଶେଷ ଚିହ୍ନ ଆବଶ୍ୟକ।</value>
+  </data>
+  <data name="AlreadyHaveAccount" xml:space="preserve">
+    <value>ପୂର୍ବରୁ ଖାତା ଅଛି କି?</value>
+  </data>
+  <data name="DontHaveAccount" xml:space="preserve">
+    <value>ଖାତା ନାହିଁ କି?</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>ଏହି ଫସଲ ତାଲିକା ବିଲୋପ କରିବେ କି? ଏହି କାର୍ଯ୍ୟ ପ୍ରତ୍ୟାହାର କରିହେବ ନାହିଁ।</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>ଏହି ପୃଷ୍ଠାକୁ ପ୍ରବେଶ ପାଇଁ ଅନୁମତି ନାହିଁ।</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>ଭୁଲ ଲଗଇନ୍ କିମ୍ବା ଖାତା ସାମୟିକ ଭାବେ ଉପଲବ୍ଧ ନାହିଁ।</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>ସଠିକ୍ ଖାତା ପ୍ରକାର ବାଛନ୍ତୁ।</value>
+  </data>
+  <data name="InvalidCrop" xml:space="preserve">
+    <value>ସଠିକ୍ ଫସଲ ବାଛନ୍ତୁ।</value>
+  </data>
+  <data name="RegistrationFailed" xml:space="preserve">
+    <value>ଖାତା ସୃଷ୍ଟି ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</value>
+  </data>
+  <data name="RequiredField">
+    <value>ଏହି ତଥ୍ୟ ପୂରଣ କରିବା ଆବଶ୍ୟକ।</value>
+  </data>
+  <data name="InvalidEmail">
+    <value>ସଠିକ୍ ଇମେଲ୍ ଠିକଣା ଦିଅନ୍ତୁ।</value>
+  </data>
+  <data name="InvalidMobile">
+    <value>ସଠିକ୍ 10 ଅଙ୍କର ମୋବାଇଲ୍ ନମ୍ବର ଦିଅନ୍ତୁ।</value>
+  </data>
+  <data name="PasswordLength">
+    <value>ପାସୱାର୍ଡ 8 ରୁ 100 ଅକ୍ଷର ମଧ୍ୟରେ ହେବା ଉଚିତ।</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>ପାସୱାର୍ଡ ମେଳ ଖାଉନାହିଁ।</value>
+  </data>
+  <data name="InvalidLength">
+    <value>ଲେଖା ବହୁତ ଲମ୍ବା ଅଛି।</value>
+  </data>
+  <data name="InvalidRange">
+    <value>ଅନୁମୋଦିତ ସୀମା ମଧ୍ୟରେ ମୂଲ୍ୟ ଦିଅନ୍ତୁ।</value>
+  </data>
 </root>
